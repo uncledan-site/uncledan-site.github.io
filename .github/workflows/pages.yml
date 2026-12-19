@@ -39,15 +39,6 @@ jobs:
         env:
           JEKYLL_ENV: production
 
-      - name: Minifica l'HTML
-        # CSS e JS del tema sono già compressi; qui si comprime anche l'HTML
-        # (spazi, commenti, CSS e JS dentro le pagine). <pre> e <textarea> restano intatti.
-        run: >
-          npx --yes html-minifier-terser@7
-          --input-dir _site --output-dir _site --file-ext html
-          --collapse-whitespace --conservative-collapse --remove-comments
-          --minify-css true --minify-js true
-
       - name: Carica il sito
         uses: actions/upload-pages-artifact@v3
 
