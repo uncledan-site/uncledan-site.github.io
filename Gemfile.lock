@@ -98,7 +98,7 @@ GEM
     jekyll-theme-hydejack (9.2.1)
       jekyll (>= 3.8, < 5.0)
       jekyll-include-cache (~> 0.2)
-    jekyll-titles-from-headings (0.6.0)
+    jekyll-titles-from-headings (0.5.3)
       jekyll (>= 3.3, < 5.0)
     jekyll-watch (2.2.1)
       listen (~> 3.0)
@@ -206,7 +206,7 @@ DEPENDENCIES
   jekyll-seo-tag
   jekyll-sitemap
   jekyll-theme-hydejack (~> 9.2)
-  jekyll-titles-from-headings
+  jekyll-titles-from-headings (= 0.5.3)
   kramdown-math-katex
   webrick
 
@@ -262,7 +262,7 @@ CHECKSUMS
   jekyll-seo-tag (2.9.1) sha256=ed5c757a091048b6ef9109f856f84a29beaeb70f531ba5775a5e92129a28093e
   jekyll-sitemap (1.4.0) sha256=0de08c5debc185ea5a8f980e1025c7cd3f8e0c35c8b6ef592f15c46235cf4218
   jekyll-theme-hydejack (9.2.1) sha256=c9362ee26b0d7811cc0050c6dca3125c1f6293c85a5c0f6cbf3ea58204ae83cd
-  jekyll-titles-from-headings (0.6.0) sha256=568f5f262712f0c4629110c05e95d14f52de9fc613554c8fe9e2e8ba71d761ae
+  jekyll-titles-from-headings (0.5.3) sha256=77366754e361ea7b5d87881f5b1380835f5ce910c240a4d9ac2d7afe86d28481
   jekyll-watch (2.2.1) sha256=bc44ed43f5e0a552836245a54dbff3ea7421ecc2856707e8a1ee203a8387a7e1
   json (2.21.2) sha256=1f1d3b7cf2b3ba1a69beca0bb6db13d5438b80bff3cd54cdaaa620b9b07c1c6a
   katex (0.11.0) sha256=6f9fa9a13e2ba616a0f8d783cc9b30979f0eefb0f5f1e04e66fe7dd8eb682e78

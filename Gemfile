@@ -24,7 +24,9 @@ group :jekyll_plugins do
   gem "jekyll-relative-links"
   gem "jekyll-seo-tag"
   gem "jekyll-sitemap"
-  gem "jekyll-titles-from-headings"
+  # 0.5.3 toglie dal testo il titolo `#` anche quando il titolo è nel front matter;
+  # dalla 0.6.0 non più, e nei post il titolo comparirebbe due volte
+  gem "jekyll-titles-from-headings", "0.5.3"
   gem "jekyll-include-cache"
   # Plugin non supportati dalla build classica di GitHub Pages
   gem "jekyll-last-modified-at"

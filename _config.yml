@@ -219,6 +219,9 @@ kramdown:
 # These settings are specific to Hydejack.
 
 hydejack:
+  # Niente breadcrumb in cima alle pagine (novità di Hydejack 9.2, mostrava lo slug intero)
+  no_breadcrumbs:      true
+
   # Configure the order of complementary content on blog posts
   post_addons:         [about, newsletter, related, random, comments]
 
