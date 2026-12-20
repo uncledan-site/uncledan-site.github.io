@@ -121,7 +121,7 @@ Now I think it&#8217;s everything. The next solution!
 * * *
 
 <p style="text-align: center;">
-  <a title="grub.cfg.ORIGINAL" href="wp-content/uploads/2011/06/grub.cfg_.ORIGINAL.txt" target="_blank">grub.cfg.ORIGINAL</a> | <a title="grub.cfg" href="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2011/06/grub.cfg_.txt>grub.cfg</a> | <a title="Partitions" href="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2011/06/screenshot.png" target="_blank"><em>Partitions</em></a>
+  <a title="grub.cfg.ORIGINAL" href="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2011/06/grub.cfg_.ORIGINAL.txt" target="_blank">grub.cfg.ORIGINAL</a> | <a title="grub.cfg" href="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2011/06/grub.cfg_.txt" target="_blank">grub.cfg</a> | <a title="Partitions" href="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2011/06/screenshot.png" target="_blank"><em>Partitions</em></a>
 </p>
 
 <p style="text-align: center;">
