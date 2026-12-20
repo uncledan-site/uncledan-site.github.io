@@ -4,8 +4,8 @@
 
 url: https://uncledan-site.github.io
 
-# Le cartelle pesanti restano fuori dal sito finché non sono servite da R2
-# (files.uncledan.it): con loro il sito supera il limite di 1 GB di Pages.
+# files/ e uploads/ sono servite da pCloud; gallery/ è pubblicata qui
+# (sito di circa 690 MB, sotto il limite di 1 GB di GitHub Pages).
 exclude:
   - .jekyll-cache
   - .sass-cache
@@ -14,6 +14,3 @@ exclude:
   - Gemfile.lock
   - netlify.toml
   - README.md
-  - files
-  - gallery
-  - uploads
