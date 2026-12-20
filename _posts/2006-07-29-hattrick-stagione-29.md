@@ -14,8 +14,8 @@ tags:
   - felsina celtics
   - hattrick
 ---
-![Stagione 29 - Classifica](/uploads/2007/10/29-1-classifica.png)
+![Stagione 29 - Classifica](https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2007/10/29-1-classifica.png)
 
-![Stagione 29 - Calendario](/uploads/2007/10/29-2-calendario.png)
+![Stagione 29 - Calendario](https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2007/10/29-2-calendario.png)
 
-![Stagione 29 - Marcatori](/uploads/2007/10/29-3-marcatori.png)
+![Stagione 29 - Marcatori](https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2007/10/29-3-marcatori.png)

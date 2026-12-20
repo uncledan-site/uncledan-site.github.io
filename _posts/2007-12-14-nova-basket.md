@@ -23,7 +23,7 @@ tags:
 </p>
 
 <p style="text-align: center">
-  <a title="Nova Basket Page" href="/basket/2007-2008-nova-basket-castenaso/"><img title="Nova Basket Page" src="/uploads/2007/12/08122007232.jpg" alt="Nova Basket Page" width="240" height="180" /></a>
+  <a title="Nova Basket Page" href="/basket/2007-2008-nova-basket-castenaso/"><img title="Nova Basket Page" src="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2007/12/08122007232.jpg" alt="Nova Basket Page" width="240" height="180" /></a>
 </p>
 
 <p align="justify">

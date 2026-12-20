@@ -20,5 +20,5 @@ tags:
 </h1>
 
 <p style="text-align: center;">
-  <img title="Download Day" src="/uploads/2008/06/dday_badge_fox.png" border="0" alt="Download Day" />
+  <img title="Download Day" src="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2008/06/dday_badge_fox.png" border="0" alt="Download Day" />
 </p>

@@ -8,7 +8,7 @@ guid: old-wordpress-guid=1027
 permalink: /2011-05-30-rifondazione-hattrickiana.html
 mytory_md_visits_count:
   - "64"
-image: /uploads/2011/05/30-05-2011-Hattrick-Rifondazione-TN.png
+image: https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2011/05/30-05-2011-Hattrick-Rifondazione-TN.png
 categories:
   - Hattrick
 tags:
@@ -16,4 +16,4 @@ tags:
   - hattrick
   - rifondazione
 ---
-<a title="Rifondazione Hattrickiana" href="/uploads/2011/05/30-05-2011-Hattrick-Rifondazione.png" target="_blank">Si ricomincia? Boh, stay tuned.</a>
+<a title="Rifondazione Hattrickiana" href="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2011/05/30-05-2011-Hattrick-Rifondazione.png" target="_blank">Si ricomincia? Boh, stay tuned.</a>

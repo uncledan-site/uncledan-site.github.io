@@ -41,7 +41,7 @@ tags:
 > 
 > **You can also accomplish the same thing (from what I’m told) with PLink and PuTTy on a Windows operating system however I have never attempted it.**
 > 
-> **If you do accomplish this with PuTTY and PLink, please comment so others can bask in the glory that you have accomplished! ![:)](/uploads/demix/icon_smile.gif)
+> **If you do accomplish this with PuTTY and PLink, please comment so others can bask in the glory that you have accomplished! ![:)](https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/demix/icon_smile.gif)
   
 >** 
 > 

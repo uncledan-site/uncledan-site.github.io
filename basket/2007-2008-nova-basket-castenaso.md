@@ -17,7 +17,7 @@ mytory_md_visits_count:
 </p>
 
 <p style="text-align: center;">
-  <a title="Foto Nova Basket n. 1" href="/uploads/2007/12/08122007230.jpg"><img title="Foto Nova Basket n. 1" src="/uploads/2007/12/08122007230.jpg" alt="Foto Nova Basket n. 1" width="400" height="300" /></a>
+  <a title="Foto Nova Basket n. 1" href="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2007/12/08122007230.jpg"><img title="Foto Nova Basket n. 1" src="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2007/12/08122007230.jpg" alt="Foto Nova Basket n. 1" width="400" height="300" /></a>
 </p>
 
 <p style="text-align: justify;">
@@ -25,7 +25,7 @@ mytory_md_visits_count:
 </p>
 
 <p style="text-align: center;">
-  <a title="Foto Nova Basket n. 2" href="/uploads/2007/12/08122007232.jpg"><img title="Foto Nova Basket n. 2" src="/uploads/2007/12/08122007232.jpg" alt="Foto Nova Basket n. 2" width="400" height="300" /></a>
+  <a title="Foto Nova Basket n. 2" href="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2007/12/08122007232.jpg"><img title="Foto Nova Basket n. 2" src="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2007/12/08122007232.jpg" alt="Foto Nova Basket n. 2" width="400" height="300" /></a>
 </p>
 
 <p style="text-align: justify;">

@@ -80,7 +80,7 @@ E verifichiamo andando con il nostro _browser_ preferito all&#8217;indirizzo `ht
 
 Il server è pronto per l&#8217;utilizzo come test, ma non aperto &#8220;al mondo&#8221;: se vogliamo renderlo visibile occorre aprire il firewall per il servizio _http_. Ci sono molti modi per farlo, la il più veloce è da YaST | Firewall.
 
-[<img class="alignnone size-full wp-image-2530" src="/uploads/2017/11/Apache2.png" alt="" width="800" height="600" srcset="/uploads/2017/11/Apache2.png 800w, /uploads/2017/11/Apache2-300x225.png 300w, /uploads/2017/11/Apache2-768x576.png 768w" sizes="(max-width: 800px) 100vw, 800px" />](/uploads/2017/11/Apache2.png)
+[<img class="alignnone size-full wp-image-2530" src="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2017/11/Apache2.png" alt="" width="800" height="600" srcset="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2017/11/Apache2.png 800w, https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2017/11/Apache2-300x225.png 300w, https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2017/11/Apache2-768x576.png 768w" sizes="(max-width: 800px) 100vw, 800px" />](https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2017/11/Apache2.png)
 
 # PHP7
 
@@ -104,7 +104,7 @@ Anche in questo caso creiamo un piccolo file di test:
 
 Ora, sempre con il browser che preferiamo, colleghiamoci a `http://localhost/phpinfo.php`.
 
-[<img class="alignnone size-full wp-image-2532" src="/uploads/2017/11/PHP7.png" alt="" width="800" height="600" srcset="/uploads/2017/11/PHP7.png 800w, /uploads/2017/11/PHP7-300x225.png 300w, /uploads/2017/11/PHP7-768x576.png 768w" sizes="(max-width: 800px) 100vw, 800px" />](/uploads/2017/11/PHP7.png)
+[<img class="alignnone size-full wp-image-2532" src="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2017/11/PHP7.png" alt="" width="800" height="600" srcset="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2017/11/PHP7.png 800w, https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2017/11/PHP7-300x225.png 300w, https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2017/11/PHP7-768x576.png 768w" sizes="(max-width: 800px) 100vw, 800px" />](https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2017/11/PHP7.png)
 
 &nbsp;
 
@@ -213,6 +213,6 @@ e riavviare il server _web_:
 
 Ora per accedere all&#8217;interfaccia colleghiamoci, sempre con il browser preferito, all&#8217;indirizzo `http://localhost/phpMyAdmin/` da locale oppure a `http://_indirizzo_ip_/phpMyAdmin/` da remoto.
 
-[<img class="alignnone size-full wp-image-2531" src="/uploads/2017/11/phpMyAdmin.png" alt="" width="800" height="600" srcset="/uploads/2017/11/phpMyAdmin.png 800w, /uploads/2017/11/phpMyAdmin-300x225.png 300w, /uploads/2017/11/phpMyAdmin-768x576.png 768w" sizes="(max-width: 800px) 100vw, 800px" />](/uploads/2017/11/phpMyAdmin.png)
+[<img class="alignnone size-full wp-image-2531" src="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2017/11/phpMyAdmin.png" alt="" width="800" height="600" srcset="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2017/11/phpMyAdmin.png 800w, https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2017/11/phpMyAdmin-300x225.png 300w, https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2017/11/phpMyAdmin-768x576.png 768w" sizes="(max-width: 800px) 100vw, 800px" />](https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2017/11/phpMyAdmin.png)
 
 Ecco pronto il nostro server **LAMP** (anzi _LAMPpma_!)

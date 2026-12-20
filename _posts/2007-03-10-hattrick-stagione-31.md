@@ -14,8 +14,8 @@ tags:
   - felsina celtics
   - hattrick
 ---
-![Stagione 31 - Classifica](/uploads/2007/10/31-1-classifica.png)
+![Stagione 31 - Classifica](https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2007/10/31-1-classifica.png)
 
-![Stagione 31 - Calendario](/uploads/2007/10/31-2-calendario.png)
+![Stagione 31 - Calendario](https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2007/10/31-2-calendario.png)
 
-![Stagione 31 - Marcatori](/uploads/2007/10/31-3-marcatori.png)
+![Stagione 31 - Marcatori](https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2007/10/31-3-marcatori.png)

@@ -20,5 +20,5 @@ tags:
 </p>
 
 <p style="text-align: center;">
-  <a href="/gallery/31-Snowy-Night-Bologna,-18-12-2009.html"><br /> <img class="aligncenter" title="Neve!!!" src="/uploads/2009/12/2009-12-18-P1010132-400x300.jpg" alt="" width="400" height="300" /></a>
+  <a href="/gallery/31-Snowy-Night-Bologna,-18-12-2009.html"><br /> <img class="aligncenter" title="Neve!!!" src="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2009/12/2009-12-18-P1010132-400x300.jpg" alt="" width="400" height="300" /></a>
 </p>
