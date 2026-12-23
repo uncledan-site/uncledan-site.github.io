@@ -59,7 +59,7 @@ menu:
   - title:             Contatti
     url:               /contatti/
   - title:             File Archive
-    url:               https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/
+    url:               /archive/
   - title:             Gallery
     url:               /gallery/
   - title:             Guida MP3
@@ -85,6 +85,17 @@ legal:
 
 # This text will appear in a `<small>` tag in the footer of every page.
 copyright:             © 2017-2027. All rights reserved.
+
+# Indirizzi dei file esterni (senza barra finale)
+# ---------------------------------------------------------------------------------------
+# Le pagine di /gallery/ e /archive/ nascono dagli elenchi in `_data/`; i file stanno qui.
+# Con Cloudflare R2 diventano https://files.uncledan.it/gallery e .../archive,
+# e `archive_url_cartelle` si toglie.
+gallery_url:           https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/gallery
+archive_url:           https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive
+archive_url_cartelle:
+  apps:                https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/apps
+  sources:             https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/sources
 
 # Format of the permalinks
 permalink:             /:year/:month/:day/:title/

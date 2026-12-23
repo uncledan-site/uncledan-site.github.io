@@ -24,7 +24,11 @@ Il sito risponde su <http://localhost:4000/>.
 | Articoli | `_posts/`, pubblicati in `/AAAA/MM/GG/titolo/` |
 | Pagine | file `.md` nella cartella principale |
 | Categorie e tag | `_featured_categories/` e `_featured_tags/`, un file ciascuno |
+| Gallery | elenco degli album in `_data/gallery.yml` |
+| File Archive | elenco in `_data/archive.yml`, esclusioni in `_data/archive_esclusi.yml` |
 | Menu e impostazioni | `_config.yml` |
+
+Le pagine di `/gallery/` e `/archive/` si creano da sole dagli elenchi, con [`_plugins/pagine_da_elenco.rb`](_plugins/pagine_da_elenco.rb). Gli indirizzi dei file sono in `_config.yml` (`gallery_url`, `archive_url`): se i file si spostano si cambiano quelli e, se serve, gli elenchi.
 
 Gli indirizzi precedenti degli articoli sono in `redirect_from`: a ognuno corrisponde una pagina statica «Pagina spostata». Negli articoli importati `last_modified_at` è fisso: se ne modifichi uno, aggiorna la data o togli la riga.
 

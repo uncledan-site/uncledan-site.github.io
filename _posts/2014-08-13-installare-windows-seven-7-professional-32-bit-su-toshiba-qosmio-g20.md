@@ -94,15 +94,15 @@ Spero che questi appunti possano essere utili a qualcuno ed elenco qui di seguit
 
 ## Riepilogo driver utilizzati:
 
-  * [1A &#8211; TOSHIBA RAID](https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/1A-TOSHIBA-RAID.zip) driver riciclato
-  * [1B &#8211; TOSHIBA RAID Virtual Device](https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/1B-TOSHIBA-RAID-Virtual-Device.zip) driver riciclato
-  * [2A &#8211; NVIDIA GeForce Go 6600](https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/2A-NVIDIA-GeForce-Go-6600.zip) driver riciclato
-  * [2B &#8211; NVIDIA GeForce Go 6600 (Update)](https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/2B-NVIDIA-GeForce-Go-6600-Update.zip) driver scaricato
-  * [3 &#8211; Intel(R) PRO Wireless 2200BG Network Connection](https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/3-IntelR-PRO-Wireless-2200BG-Network-Connection.zip) driver Vista
-  * [4 &#8211; TOSHIBA PCI DVB-T Analog Hybrid Tuner](https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/4-TOSHIBA-PCI-DVB-T-Analog-Hybrid-Tuner.zip) driver riciclato
-  * [5 &#8211; SigmaTel High Definition Audio CODEC](https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/5-SigmaTel-High-Definition-Audio-CODEC.zip) driver scaricato
-  * [6A &#8211; SD Card Reader](https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/6A-SD-Card-Reader.zip) driver riciclato
-  * <a href="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/6B-SD-Card-Reader-Utilities.zip" target="_blank">6B &#8211; SD Card Reader Utilities</a> driver scaricato
-  * [7 &#8211; Bluetooth Stack](https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/7-Bluetooth-Stack.zip) driver scaricato
+  * [1A &#8211; TOSHIBA RAID]({{ site.archive_url }}/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/1A-TOSHIBA-RAID.zip) driver riciclato
+  * [1B &#8211; TOSHIBA RAID Virtual Device]({{ site.archive_url }}/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/1B-TOSHIBA-RAID-Virtual-Device.zip) driver riciclato
+  * [2A &#8211; NVIDIA GeForce Go 6600]({{ site.archive_url }}/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/2A-NVIDIA-GeForce-Go-6600.zip) driver riciclato
+  * [2B &#8211; NVIDIA GeForce Go 6600 (Update)]({{ site.archive_url }}/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/2B-NVIDIA-GeForce-Go-6600-Update.zip) driver scaricato
+  * [3 &#8211; Intel(R) PRO Wireless 2200BG Network Connection]({{ site.archive_url }}/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/3-IntelR-PRO-Wireless-2200BG-Network-Connection.zip) driver Vista
+  * [4 &#8211; TOSHIBA PCI DVB-T Analog Hybrid Tuner]({{ site.archive_url }}/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/4-TOSHIBA-PCI-DVB-T-Analog-Hybrid-Tuner.zip) driver riciclato
+  * [5 &#8211; SigmaTel High Definition Audio CODEC]({{ site.archive_url }}/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/5-SigmaTel-High-Definition-Audio-CODEC.zip) driver scaricato
+  * [6A &#8211; SD Card Reader]({{ site.archive_url }}/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/6A-SD-Card-Reader.zip) driver riciclato
+  * <a href="{{ site.archive_url }}/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/6B-SD-Card-Reader-Utilities.zip" target="_blank">6B &#8211; SD Card Reader Utilities</a> driver scaricato
+  * [7 &#8211; Bluetooth Stack]({{ site.archive_url }}/Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014/7-Bluetooth-Stack.zip) driver scaricato
 
 &nbsp;

@@ -51,7 +51,7 @@ I think that&#8217;s all, now&#8230; have fun!
   
   <tr>
     <td style="font-family: monospace;">
-      www.uncledan.it/pardus/ip/official<br /> <em><a href="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive/Web/Pardus/ImagePacks/official/preloader.php" target="_blank">(preloader)</a></em>
+      www.uncledan.it/pardus/ip/official<br /> <em><a href="{{ site.archive_url }}/Web/Pardus/ImagePacks/official/preloader.php" target="_blank">(preloader)</a></em>
     </td>
     
     <td>
@@ -61,7 +61,7 @@ I think that&#8217;s all, now&#8230; have fun!
   
   <tr>
     <td style="font-family: monospace;">
-      www.uncledan.it/pardus/ip/official_xp<br /> <em><a href="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive/Web/Pardus/ImagePacks/official_xp/preloader.php" target="_blank">(preloader)</a></em>
+      www.uncledan.it/pardus/ip/official_xp<br /> <em><a href="{{ site.archive_url }}/Web/Pardus/ImagePacks/official_xp/preloader.php" target="_blank">(preloader)</a></em>
     </td>
     
     <td>
@@ -71,7 +71,7 @@ I think that&#8217;s all, now&#8230; have fun!
   
   <tr>
     <td style="font-family: monospace;">
-      www.uncledan.it/pardus/ip/sunstrike<br /> <em><a href="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive/Web/Pardus/ImagePacks/sunstrike/preloader.php" target="_blank">(preloader)</a></em>
+      www.uncledan.it/pardus/ip/sunstrike<br /> <em><a href="{{ site.archive_url }}/Web/Pardus/ImagePacks/sunstrike/preloader.php" target="_blank">(preloader)</a></em>
     </td>
     
     <td>
@@ -81,7 +81,7 @@ I think that&#8217;s all, now&#8230; have fun!
   
   <tr>
     <td style="font-family: monospace;">
-      www.uncledan.it/pardus/ip/sunstrike_xp<br /> <em><a href="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive/Web/Pardus/ImagePacks/sunstrike_xp/preloader.php" target="_blank">(preloader)</a></em>
+      www.uncledan.it/pardus/ip/sunstrike_xp<br /> <em><a href="{{ site.archive_url }}/Web/Pardus/ImagePacks/sunstrike_xp/preloader.php" target="_blank">(preloader)</a></em>
     </td>
     
     <td>
@@ -91,7 +91,7 @@ I think that&#8217;s all, now&#8230; have fun!
   
   <tr>
     <td style="font-family: monospace;">
-      www.uncledan.it/pardus/ip/zealeous<br /> <em><a href="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive/Web/Pardus/ImagePacks/zealeous/preloader.php">(preloader)</a></em>
+      www.uncledan.it/pardus/ip/zealeous<br /> <em><a href="{{ site.archive_url }}/Web/Pardus/ImagePacks/zealeous/preloader.php">(preloader)</a></em>
     </td>
     
     <td>
@@ -101,7 +101,7 @@ I think that&#8217;s all, now&#8230; have fun!
   
   <tr>
     <td style="vertical-align: top; font-family: monospace;">
-      www.uncledan.it/pardus/ip/hybrid1<br /> <em><a href="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive/Web/Pardus/ImagePacks/hybrid1/preloader.php" target="_blank">(preloader)</a></em>
+      www.uncledan.it/pardus/ip/hybrid1<br /> <em><a href="{{ site.archive_url }}/Web/Pardus/ImagePacks/hybrid1/preloader.php" target="_blank">(preloader)</a></em>
     </td>
     
     <td>
@@ -132,7 +132,7 @@ I think that&#8217;s all, now&#8230; have fun!
   
   <tr>
     <td style="font-family: monospace;">
-      www.uncledan.it/pardus/ip/uncledan/legacy<br /> <em><a href="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive/Web/Pardus/ImagePacks/uncledan/legacy/preloader.php" target="_blank">(preloader)</a></em>
+      www.uncledan.it/pardus/ip/uncledan/legacy<br /> <em><a href="{{ site.archive_url }}/Web/Pardus/ImagePacks/uncledan/legacy/preloader.php" target="_blank">(preloader)</a></em>
     </td>
     
     <td>
@@ -142,11 +142,11 @@ I think that&#8217;s all, now&#8230; have fun!
   
   <tr>
     <td style="font-family: monospace;">
-      www.uncledan.it/pardus/ip/uncledan/images<br /> <em><a href="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive/Web/Pardus/ImagePacks/uncledan/images/preloader.php" target="_blank">(preloader)</a></em>
+      www.uncledan.it/pardus/ip/uncledan/images<br /> <em><a href="{{ site.archive_url }}/Web/Pardus/ImagePacks/uncledan/images/preloader.php" target="_blank">(preloader)</a></em>
     </td>
     
     <td>
-      My new working folder: you&#8217;ll never know what is in there, because&#8230; I don&#8217;t know either. Based on the new<em> Standard HQ</em> image pack.<br /> <a href="https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive/Web/Pardus/ImagePacks/uncledan/images/opponents_64x64_HQ_v0-3.zip" target="_blank"><strong>ZIP of opponents Standard HQ 64&#215;64 with XP shown.</strong></a>
+      My new working folder: you&#8217;ll never know what is in there, because&#8230; I don&#8217;t know either. Based on the new<em> Standard HQ</em> image pack.<br /> <a href="{{ site.archive_url }}/Web/Pardus/ImagePacks/uncledan/images/opponents_64x64_HQ_v0-3.zip" target="_blank"><strong>ZIP of opponents Standard HQ 64&#215;64 with XP shown.</strong></a>
     </td>
   </tr>
 </table>

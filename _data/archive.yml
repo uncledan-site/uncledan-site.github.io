@@ -1,0 +1,586 @@
+# Elenco dell'archivio: da qui nascono le pagine in /archive/, una per cartella.
+# `cartella` è il percorso dentro `archive_url` (_config.yml).
+# Creato da _script/elenco_archivio.py; si può anche modificare a mano.
+
+- cartella: ""
+- cartella: "apps"
+  file:
+    - {nome: "apps.zip", byte: 123098576, data: 2026-11-10}
+    - {nome: "BLACK_FHD.png", byte: 2202, data: 2026-07-07}
+    - {nome: "cx-file-explorer-2-7-8.apk", byte: 19527772, data: 2026-07-31}
+    - {nome: "fr.neamar.kiss_224.apk", byte: 2205788, data: 2026-07-07}
+    - {nome: "net.sourceforge.opencamera_96.apk", byte: 4973923, data: 2026-07-31}
+    - {nome: "org.mozilla.fennec_fdroid_1530020.apk", byte: 126543616, data: 2026-07-31}
+    - {nome: "rkr.simplekeyboard.inputmethod_146.apk", byte: 662330, data: 2026-07-31}
+    - {nome: "TabelloneBaskinCast-v26.0a-signed.apk", byte: 1065073, data: 2026-08-07}
+- cartella: "apps/archive"
+  file:
+    - {nome: "Amazon Alexa 2.2.674539.0.apk+", byte: 364220197, data: 2026-04-11}
+    - {nome: "Amazon Music 26.9.0.apk+", byte: 269637654, data: 2026-04-11}
+    - {nome: "Amazon Photos 2.40.995.0-aosp-921521741g.apk", byte: 129628864, data: 2026-04-02}
+    - {nome: "Amazon Shopping 32.7.0.100.apk+", byte: 173866724, data: 2026-04-11}
+    - {nome: "Aurora Store 4.8.0.apk", byte: 9014378, data: 2026-02-10}
+    - {nome: "Cx File Explorer 2.6.7.apk", byte: 18946318, data: 2026-03-15}
+    - {nome: "Cx File Explorer 2.7.5.apk", byte: 19400716, data: 2026-06-07}
+    - {nome: "cx-file-explorer-2-7-6.apk", byte: 19400716, data: 2026-07-07}
+    - {nome: "F-Droid 1.23.1.apk", byte: 12426276, data: 2026-02-10}
+    - {nome: "Key Mapper 4.2.0-foss.apk", byte: 13543837, data: 2026-06-11}
+    - {nome: "KISS Launcher 3.23.0.apk+", byte: 595126, data: 2026-02-10}
+    - {nome: "KISS Launcher 3.25.2.apk", byte: 2226380, data: 2026-06-10}
+    - {nome: "net.sourceforge.opencamera_93.apk", byte: 4978544, data: 2026-07-07}
+    - {nome: "Open Camera 1.55.apk", byte: 4982231, data: 2026-04-11}
+    - {nome: "Open Camera 1.56.2.apk", byte: 4978282, data: 2026-06-10}
+    - {nome: "org.mozilla.fennec_fdroid_1520420.apk", byte: 124304148, data: 2026-07-07}
+    - {nome: "pCloud 4.19.3.apk+", byte: 55641789, data: 2026-04-16}
+    - {nome: "pCloud 4.21.0.apk+", byte: 56635843, data: 2026-06-10}
+    - {nome: "rkr.simplekeyboard.inputmethod_145.apk", byte: 662274, data: 2026-07-07}
+    - {nome: "Simple Keyboard 6.3.apk", byte: 620016, data: 2026-02-10}
+    - {nome: "Simple Keyboard 6.4.apk", byte: 662274, data: 2026-06-10}
+    - {nome: "TabelloneBaskinCast-v1.1.3-pwa1.17.1-signed.apk", byte: 1068892, data: 2026-07-09}
+    - {nome: "TabelloneBaskinCast-v1.1.4-pwa1.17.4-signed.apk", byte: 1069327, data: 2026-07-11}
+    - {nome: "TabelloneBaskinCast-v1.1.6-pwa1.17.7-signed.apk", byte: 1112495, data: 2026-07-17}
+    - {nome: "TabelloneBaskinCast-v1.3.0-pwa2026-signed.apk", byte: 1137810, data: 2026-07-31}
+    - {nome: "TabelloneBaskinCast-v26.0-signed.apk", byte: 1146092, data: 2026-08-07}
+    - {nome: "Tor Browser 15.0.5 (140.7.0esr).apk", byte: 110876025, data: 2026-01-31}
+- cartella: "Articles"
+- cartella: "Articles/album-art-e-itunes-10-2009"
+  file:
+    - {nome: "teridons_itunes_scripts.zip", byte: 2394824, data: 2009-10-20}
+- cartella: "Articles/guida-mp3"
+  file:
+    - {nome: "bestmp3guide-md5.txt", byte: 1418, data: 2019-09-02}
+    - {nome: "bestmp3guide.gif", byte: 2573, data: 2009-06-19}
+    - {nome: "eac09b4.exe", byte: 1261210, data: 2009-06-19}
+    - {nome: "lame.exe", byte: 188928, data: 2009-06-19}
+    - {nome: "MP3byMyden[Adapter0 - ID0].CFG", byte: 14712, data: 2009-06-19}
+    - {nome: "MP3byMyden[Adapter0 - ID1].CFG", byte: 14712, data: 2009-06-19}
+    - {nome: "MP3byMyden[Adapter1 - ID0].CFG", byte: 14712, data: 2009-06-19}
+    - {nome: "MP3byMyden[Adapter1 - ID1].CFG", byte: 14712, data: 2009-06-19}
+    - {nome: "MP3byMyden[Adapter2 - ID0].CFG", byte: 14712, data: 2009-06-19}
+    - {nome: "MP3byMyden[Adapter2 - ID1].CFG", byte: 14712, data: 2009-06-19}
+    - {nome: "MP3byMyden[Adapter2 - ID2].CFG", byte: 14712, data: 2009-06-19}
+    - {nome: "MP3byMyden[Adapter2 - ID3].CFG", byte: 14712, data: 2009-06-19}
+    - {nome: "MP3byMyden[Adapter3 - ID0].CFG", byte: 14712, data: 2009-06-19}
+    - {nome: "MP3byMyden[Adapter3 - ID1].CFG", byte: 14712, data: 2009-06-19}
+    - {nome: "MP3byMyden[Adapter3 - ID2].CFG", byte: 14712, data: 2009-06-19}
+    - {nome: "MP3byMyden[Adapter3 - ID3].CFG", byte: 14712, data: 2009-06-19}
+    - {nome: "MP3byMyden[Adapter4 - ID0].CFG", byte: 14712, data: 2009-06-19}
+    - {nome: "MP3byMyden[Adapter4 - ID1].CFG", byte: 14712, data: 2009-06-19}
+    - {nome: "MP3byMyden[Adapter4 - ID2].CFG", byte: 14712, data: 2009-06-19}
+    - {nome: "MP3byMyden[Adapter4 - ID3].CFG", byte: 14712, data: 2009-06-19}
+    - {nome: "MP3byMydenCFG.zip", byte: 31222, data: 2009-06-19}
+    - {nome: "wnaspi32.dll", byte: 172099, data: 2009-06-19}
+- cartella: "Articles/installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20-08-2014"
+  file:
+    - {nome: "1A-TOSHIBA-RAID.zip", byte: 105038, data: 2014-08-29}
+    - {nome: "1B-TOSHIBA-RAID-Virtual-Device.zip", byte: 1016, data: 2014-08-29}
+    - {nome: "2A-NVIDIA-GeForce-Go-6600.zip", byte: 9064546, data: 2014-08-29}
+    - {nome: "2B-NVIDIA-GeForce-Go-6600-Update.zip", byte: 79442192, data: 2014-08-29}
+    - {nome: "3-IntelR-PRO-Wireless-2200BG-Network-Connection.zip", byte: 6363118, data: 2014-08-29}
+    - {nome: "4-TOSHIBA-PCI-DVB-T-Analog-Hybrid-Tuner.zip", byte: 455864, data: 2014-08-29}
+    - {nome: "5-SigmaTel-High-Definition-Audio-CODEC.zip", byte: 5386186, data: 2014-08-29}
+    - {nome: "6A-SD-Card-Reader.zip", byte: 79732, data: 2014-08-29}
+    - {nome: "6B-SD-Card-Reader-Utilities.zip", byte: 8973661, data: 2014-08-29}
+    - {nome: "7-Bluetooth-Stack.zip", byte: 38702804, data: 2014-08-29}
+- cartella: "Articles/ramdisk-04-2010"
+  file:
+    - {nome: "Gavotte_RAMDisk_1.0.4096.5_200811130.zip", byte: 178998, data: 2015-09-16}
+- cartella: "Articles/supporto-usb-2-0-in-windows-2000-professional-05-2010"
+  file:
+    - {nome: "Microsoft-Corporation-Other-Hardware-NEC-PCI-to-USB-Enhanced-Host-Controller-B0.zip", byte: 114785, data: 2015-09-16}
+- cartella: "Basket"
+- cartella: "Basket/Foto Lame"
+- cartella: "Basket/Foto Lame/2004-2005"
+  file:
+    - {nome: "05-Fabio_small.jpg", byte: 22727, data: 2007-05-05}
+    - {nome: "06-Simon_small.jpg", byte: 27234, data: 2007-05-05}
+    - {nome: "07-Fasu_small.jpg", byte: 24149, data: 2007-05-05}
+    - {nome: "08-Andy_small.jpg", byte: 23666, data: 2007-05-05}
+    - {nome: "09-Nunzio_small.jpg", byte: 23866, data: 2007-05-05}
+    - {nome: "10-Franz_small.jpg", byte: 24695, data: 2007-05-05}
+    - {nome: "12-Bane_small.jpg", byte: 25334, data: 2007-05-05}
+    - {nome: "14-Gianlu_small.jpg", byte: 26074, data: 2007-05-05}
+    - {nome: "15-Zanna_small.jpg", byte: 24618, data: 2007-05-05}
+    - {nome: "16-Chiaro_small.jpg", byte: 24130, data: 2007-05-05}
+    - {nome: "18-Dave_small.jpg", byte: 27448, data: 2007-05-05}
+    - {nome: "19-Acarlo_small.jpg", byte: 23605, data: 2007-05-05}
+    - {nome: "20-Rollo_small.jpg", byte: 24877, data: 2007-05-05}
+    - {nome: "index.htm", byte: 8758, data: 2009-10-17}
+    - {nome: "Lame2004-2005.zip", byte: 21741232, data: 2007-05-05}
+    - {nome: "player-unknown.gif", byte: 11410, data: 2007-05-05}
+    - {nome: "Tutti with coach_medium.jpg", byte: 39635, data: 2007-05-05}
+- cartella: "Basket/Foto Lame/2006-2007"
+  file:
+    - {nome: "index.htm", byte: 8758, data: 2009-10-17}
+    - {nome: "Lame2006-2007.zip", byte: 13470558, data: 2007-09-06}
+    - {nome: "Lame_2006-2007_1.JPG", byte: 1919638, data: 2007-05-05}
+    - {nome: "Lame_2006-2007_2.JPG", byte: 1980593, data: 2007-05-05}
+    - {nome: "Lame_2006-2007_3.JPG", byte: 1949468, data: 2007-05-05}
+    - {nome: "Lame_2006-2007_4.JPG", byte: 1946386, data: 2007-05-05}
+    - {nome: "Lame_2006-2007_5.JPG", byte: 1949270, data: 2007-05-05}
+    - {nome: "Lame_2006-2007_6.JPG", byte: 1874923, data: 2007-05-05}
+    - {nome: "Lame_2006-2007_7.JPG", byte: 1909412, data: 2007-05-05}
+    - {nome: "TN_Lame_2006-2007_1.jpg", byte: 59004, data: 2007-09-06}
+    - {nome: "TN_Lame_2006-2007_2.jpg", byte: 9907, data: 2007-09-06}
+    - {nome: "TN_Lame_2006-2007_3.jpg", byte: 9988, data: 2007-09-06}
+    - {nome: "TN_Lame_2006-2007_4.jpg", byte: 9879, data: 2007-09-06}
+    - {nome: "TN_Lame_2006-2007_5.jpg", byte: 10009, data: 2007-09-06}
+    - {nome: "TN_Lame_2006-2007_6.jpg", byte: 8665, data: 2007-09-06}
+    - {nome: "TN_Lame_2006-2007_7.jpg", byte: 8761, data: 2007-09-06}
+- cartella: "Basket/Lame Basket PDM - AICS 2007"
+  file:
+    - {nome: "AICS_Primavera_2007_Seniores_Calendario.pdf", byte: 91931, data: 2007-05-26}
+    - {nome: "AICS_Primavera_2007_Seniores_PR-03_LAME-ARGELATO.pdf", byte: 1217018, data: 2007-05-26}
+    - {nome: "AICS_Primavera_2007_Seniores_PR-04_LAME-TEMA.pdf", byte: 1178173, data: 2007-05-26}
+    - {nome: "AICS_Primavera_2007_Seniores_PR-11_NOVA-LAME.pdf", byte: 1116565, data: 2007-05-31}
+- cartella: "Miscellanea"
+- cartella: "Miscellanea/Counter Strike Docs"
+- cartella: "Miscellanea/Counter Strike Docs/Sniping"
+- cartella: "Miscellanea/Counter Strike Docs/Sniping/OOo"
+  file:
+    - {nome: "ukterrorist.com - CS Sniper Guide.odt", byte: 14292, data: 2006-07-20}
+    - {nome: "ukterrorist.com - CS Sniping.odt", byte: 22028, data: 2006-07-20}
+- cartella: "Miscellanea/Counter Strike Docs/Sniping/pdf"
+  file:
+    - {nome: "ukterrorist.com - CS Sniper Guide.pdf", byte: 105138, data: 2006-07-20}
+    - {nome: "ukterrorist.com - CS Sniping.pdf", byte: 190345, data: 2006-07-20}
+- cartella: "Miscellanea/Counter Strike Docs/Weapons"
+- cartella: "Miscellanea/Counter Strike Docs/Weapons/OOo"
+  file:
+    - {nome: "firingsquad.com - FS Counter-Strike Weapons Guide.odt", byte: 33317, data: 2006-07-31}
+- cartella: "Miscellanea/Counter Strike Docs/Weapons/pdf"
+  file:
+    - {nome: "firingsquad.com - FS Counter-Strike Weapons Guide.pdf", byte: 534228, data: 2006-07-31}
+- cartella: "Miscellanea/Driver for Nokia Data Cable DKU-5 for Windows 98SE-ME-2000-XP"
+  file:
+    - {nome: "Nokia_DKU-5_1_24.exe.md5", byte: 177, data: 2019-09-02}
+- cartella: "Miscellanea/Driver per i cavi Nokia DKU-2, DKE-2, CA-42, CA-53 e CA-70 per Windows 2000-XP"
+  file:
+    - {nome: "nokia_connectivity_cable_driver_rel_6_81_1_spa.msi", byte: 658432, data: 2008-11-29}
+    - {nome: "nokia_connectivity_cable_driver_rel_6_81_1_spa.msi.md5", byte: 207, data: 2019-09-02}
+- cartella: "Miscellanea/Internet Explorer 5.2.3 for Mac OS X"
+  file:
+    - {nome: "checksum.md5", byte: 245, data: 2019-09-02}
+    - {nome: "InternetExplorer523_en.dmg", byte: 7063235, data: 2007-03-07}
+    - {nome: "InternetExplorer523_it.dmg", byte: 7063235, data: 2007-03-07}
+- cartella: "Miscellanea/Multiple File Search and Replace"
+  file:
+    - {nome: "multiplereplacesetup.exe", byte: 373398, data: 2008-06-26}
+- cartella: "Miscellanea/Nokia PC Suite 6.86.9.3"
+  file:
+    - {nome: "Nokia_PC_Suite_rel_6_86_9_3_ita_web.exe", byte: 32538576, data: 2008-11-29}
+    - {nome: "Nokia_PC_Suite_rel_6_86_9_3_ita_web.exe.md5", byte: 196, data: 2019-09-02}
+- cartella: "Music"
+- cartella: "Music/NonHT Bazaar Compilation Vol. 1 [MP3 VERSION]- By Tabani"
+  file:
+    - {nome: "checksum-md5.txt", byte: 217, data: 2019-09-02}
+- cartella: "Software"
+  file:
+    - {nome: "C_Supremo.exe", byte: 12584132, data: 2023-09-08}
+    - {nome: "MINIKIT.zip", byte: 762080216, data: 2023-12-11}
+- cartella: "Software/Android"
+  file:
+    - {nome: "ES Gestore File PRO_Pro 1.1.4.1.apk", byte: 6905990, data: 2019-04-23}
+    - {nome: "Nova Launcher_6.1.11.apk", byte: 12296014, data: 2019-08-25}
+    - {nome: "Nova Launcher_6.1.6.apk", byte: 10797249, data: 2019-06-06}
+    - {nome: "novalauncher_6-1-6.apk", byte: 10797249, data: 2019-09-02}
+    - {nome: "quickshortcutmaker_2-4-0.apk", byte: 2115037, data: 2019-09-02}
+- cartella: "Software/EaseUS Todo Backup Free 3.5"
+- cartella: "Software/ISO Puzzle 1.7 beta"
+- cartella: "Software/Linux"
+  file:
+    - {nome: "code_1.54.3-1615806378_amd64.deb", byte: 71902592, data: 2021-03-24}
+    - {nome: "code_1.54.3-1615806378_amd64.deb.md5", byte: 67, data: 2021-03-24}
+    - {nome: "FreeFileSync_10.10_Linux.tar.gz", byte: 19826943, data: 2019-09-02}
+    - {nome: "FreeFileSync_10.10_Linux.tar.gz.md5", byte: 188, data: 2020-12-18}
+    - {nome: "FreeFileSync_10.14_Linux.tar.gz", byte: 20457360, data: 2019-09-02}
+    - {nome: "FreeFileSync_10.14_Linux.tar.gz.md5", byte: 188, data: 2019-09-02}
+    - {nome: "FreeFileSync_10.18_Linux.tar.gz", byte: 21209363, data: 2019-12-21}
+    - {nome: "FreeFileSync_10.18_Linux.tar.gz.md5", byte: 66, data: 2019-12-21}
+    - {nome: "FreeFileSync_10.19_Linux.tar.gz", byte: 21298617, data: 2019-12-30}
+    - {nome: "FreeFileSync_10.19_Linux.tar.gz.md5", byte: 66, data: 2019-12-30}
+    - {nome: "FreeFileSync_10.20_Linux.tar.gz", byte: 21414838, data: 2020-03-08}
+    - {nome: "FreeFileSync_10.20_Linux.tar.gz.md5", byte: 188, data: 2020-03-08}
+    - {nome: "FreeFileSync_10.9_Linux.tar.gz", byte: 19857426, data: 2019-09-02}
+    - {nome: "FreeFileSync_10.9_Linux.tar.gz.md5", byte: 187, data: 2020-12-18}
+    - {nome: "FreeFileSync_11.10_Linux.tar.gz", byte: 26429739, data: 2021-06-08}
+    - {nome: "FreeFileSync_11.10_Linux.tar.gz.md5", byte: 66, data: 2021-06-08}
+    - {nome: "FreeFileSync_11.4_Linux.tar.gz", byte: 25081056, data: 2020-12-12}
+    - {nome: "FreeFileSync_11.4_Linux.tar.gz.md5", byte: 187, data: 2020-12-12}
+    - {nome: "FreeFileSync_11.6_Linux.tar.gz", byte: 26015034, data: 2021-02-05}
+    - {nome: "FreeFileSync_11.8_Linux.tar.gz", byte: 26045062, data: 2021-03-24}
+    - {nome: "FreeFileSync_11.8_Linux.tar.gz.md5", byte: 65, data: 2021-03-24}
+    - {nome: "ipscan_3.5.5_amd64.deb", byte: 1782896, data: 2019-09-02}
+    - {nome: "ipscan_3.5.5_amd64.deb.md5", byte: 179, data: 2020-12-18}
+    - {nome: "ipscan_3.6.2_amd64.deb", byte: 1791148, data: 2020-03-08}
+    - {nome: "ipscan_3.6.2_amd64.deb.md5", byte: 179, data: 2020-03-08}
+    - {nome: "ipscan_3.7.3_amd64.deb", byte: 1703864, data: 2020-12-12}
+    - {nome: "ipscan_3.7.3_amd64.deb.md5", byte: 179, data: 2020-12-12}
+    - {nome: "ipscan_3.7.6_amd64.deb", byte: 1677268, data: 2021-03-24}
+    - {nome: "ipscan_3.7.6_amd64.deb.md5", byte: 57, data: 2021-03-24}
+    - {nome: "odoo_12.0.latest_all.deb", byte: 49009162, data: 2019-09-02}
+    - {nome: "odoo_12.0.latest_all.deb.md5", byte: 181, data: 2020-12-18}
+    - {nome: "pcloud_1.9.1_amd64.AppImage", byte: 57139391, data: 2021-03-24}
+    - {nome: "pcloud_1.9.1_amd64.AppImage.md5", byte: 62, data: 2021-03-24}
+    - {nome: "pcloud_2019-02-27_amd64", byte: 54705939, data: 2019-09-02}
+    - {nome: "pcloud_2019-02-27_amd64.md5", byte: 180, data: 2020-12-18}
+    - {nome: "pcloud_2019-03-23_amd64", byte: 53911237, data: 2019-09-02}
+    - {nome: "pcloud_2019-03-23_amd64.md5", byte: 180, data: 2020-12-18}
+    - {nome: "pcloud_2019-12-30_amd64", byte: 56938624, data: 2019-12-30}
+    - {nome: "pcloud_2019-12-30_amd64.md5", byte: 58, data: 2019-12-30}
+    - {nome: "pcloud_2020-03-08_amd64.AppImage", byte: 56938624, data: 2020-03-08}
+    - {nome: "pcloud_2020-03-08_amd64.AppImage.md5", byte: 189, data: 2020-03-08}
+    - {nome: "pcloud_2020-12-12_amd64.AppImage", byte: 57270690, data: 2020-12-12}
+    - {nome: "pcloud_2020-12-12_amd64.AppImage.md5", byte: 189, data: 2020-12-12}
+    - {nome: "pcloud_2021-06-08_amd64.AppImage", byte: 57418158, data: 2021-06-08}
+    - {nome: "pcloud_2021-06-08_amd64.AppImage.md5", byte: 67, data: 2021-06-08}
+    - {nome: "veeam-release-deb_1.0.8_amd64.deb", byte: 5850, data: 2021-04-15}
+    - {nome: "veeam-release-deb_1.0.8_amd64.deb.md5", byte: 190, data: 2023-08-09}
+- cartella: "Software/Microsoft Compatibility Pack"
+- cartella: "Software/Microsoft Word Viewer 2003"
+- cartella: "Software/Windows"
+- cartella: "Software/Windows/Apache 2.4.41 Win64"
+  file:
+    - {nome: "httpd-2.4.41-win64-VS16.zip", byte: 10354886, data: 2020-03-27}
+- cartella: "Software/Windows/EaseUS Todo Backup Free 3.5"
+  file:
+    - {nome: "Consigli_Aiutamici.htm", byte: 10255, data: 2019-09-02}
+    - {nome: "tb_free.exe", byte: 93321840, data: 2019-09-02}
+- cartella: "Software/Windows/FreeFileSync 10.14"
+  file:
+    - {nome: "FreeFileSync_10.14_Windows_Setup.exe", byte: 14054480, data: 2019-09-02}
+    - {nome: "FreeFileSync_10.14_Windows_Setup.exe.md5", byte: 193, data: 2019-09-02}
+- cartella: "Software/Windows/ISO Puzzle 1.7 beta"
+- cartella: "Software/Windows/MariaDB 10.4.12 Win64"
+  file:
+    - {nome: "mariadb-10.4.12-winx64.zip", byte: 64692749, data: 2020-03-27}
+- cartella: "Software/Windows/Microsoft Compatibility Pack"
+  file:
+    - {nome: "FileFormatConverters.exe", byte: 39015640, data: 2019-09-02}
+- cartella: "Software/Windows/Microsoft Word Viewer 2003"
+  file:
+    - {nome: "wordview_it-it.exe", byte: 25710872, data: 2019-09-02}
+- cartella: "Software/Windows/Odoo"
+  file:
+    - {nome: "odoo_12.0.latest.exe", byte: 252166041, data: 2019-09-02}
+- cartella: "Software/Windows/phpMyAdmin 5.0.2 All Languages"
+  file:
+    - {nome: "phpMyAdmin-5.0.2-all-languages.zip", byte: 14199213, data: 2020-03-26}
+- cartella: "sources"
+- cartella: "sources/inventapassword"
+  file:
+    - {nome: "clipboard.js-master.zip", byte: 27340, data: 2016-08-04}
+    - {nome: "flat-responsive-buttons.zip", byte: 4165, data: 2016-08-04}
+    - {nome: "inventapassword-1.1.zip", byte: 14756, data: 2016-09-01}
+    - {nome: "inventapassword-1.2.1.zip", byte: 1423728, data: 2016-11-10}
+    - {nome: "inventapassword-1.2.2.zip", byte: 1423888, data: 2016-11-23}
+    - {nome: "inventapassword-1.2.zip", byte: 1423729, data: 2016-09-30}
+    - {nome: "php-password-generator-master.zip", byte: 1616530, data: 2016-07-28}
+    - {nome: "randomme_1.0.zip", byte: 4778, data: 2016-08-04}
+- cartella: "sources/inventapassword/inventapassword-1.2.2"
+  file:
+    - {nome: "adjectives.list", byte: 1336, data: 2016-01-14}
+    - {nome: "Alberi.list", byte: 154, data: 2016-09-30}
+    - {nome: "Animali.list", byte: 2393, data: 2016-07-28}
+    - {nome: "animals.list", byte: 1195, data: 2016-01-14}
+    - {nome: "clipboard.min.js", byte: 10118, data: 2019-09-02}
+    - {nome: "Colori.list", byte: 94, data: 2016-09-30}
+    - {nome: "credits.txt", byte: 326, data: 2016-09-01}
+    - {nome: "Fiori.list", byte: 457, data: 2016-09-30}
+    - {nome: "full-word.list", byte: 2493109, data: 2016-01-14}
+    - {nome: "index.php", byte: 4944, data: 2019-09-02}
+    - {nome: "license.txt", byte: 35821, data: 2019-09-02}
+    - {nome: "tiny-word.list", byte: 214412, data: 2016-01-14}
+    - {nome: "word.list", byte: 2493109, data: 2016-01-14}
+- cartella: "Web"
+- cartella: "Web/Instant Gallery MOD 1.0 (for SHN Forums V8)"
+  file:
+    - {nome: "20041201060041_instant_gallery.zip", byte: 4666, data: 2010-07-09}
+    - {nome: "20041201060041_instant_gallery.zip.md5.txt", byte: 191, data: 2019-09-02}
+- cartella: "Web/Instant Gallery MOD 1.2 (for SHN Forums V8)"
+  file:
+    - {nome: "20050804112611_instant_gallery.zip", byte: 5219, data: 2010-07-09}
+    - {nome: "20050804112611_instant_gallery.zip.md5.txt", byte: 191, data: 2019-09-02}
+- cartella: "Web/MatDirLister 0.2"
+  file:
+    - {nome: "matdirlister_02.zip", byte: 3422, data: 2008-05-11}
+    - {nome: "matdirlister_02.zip.md5.txt", byte: 176, data: 2019-09-02}
+- cartella: "Web/more-secure-registration"
+  file:
+    - {nome: "more-secure-registration_alpha1.zip", byte: 12839, data: 2010-08-10}
+    - {nome: "more-secure-registration_alpha2.zip", byte: 12425, data: 2010-08-10}
+    - {nome: "more-secure-registration_alpha3.zip", byte: 12631, data: 2010-08-10}
+    - {nome: "more-secure-registration_alpha4.zip", byte: 18280, data: 2010-08-10}
+    - {nome: "more-secure-registration_alpha5.zip", byte: 18282, data: 2010-08-10}
+- cartella: "Web/more-secure-registration/more-secure-registration_alpha5"
+  file:
+    - {nome: "admin_accounts_pending.asp.txt", byte: 28317, data: 2019-09-02}
+    - {nome: "inc_register_miniprofile.asp.txt", byte: 16109, data: 2019-09-02}
+    - {nome: "policy.asp.txt", byte: 8910, data: 2019-09-02}
+    - {nome: "register.asp.txt", byte: 35431, data: 2019-09-02}
+- cartella: "Web/Pardus"
+  file:
+    - {nome: "PardusMultiMessager.php", byte: 14987, data: 2019-09-02}
+    - {nome: "PardusMultiMessagerUncledanIP.php", byte: 15034, data: 2019-09-02}
+- cartella: "Web/phpBB2 2.0.23 Final Release"
+  file:
+    - {nome: "description.html", byte: 4818, data: 2019-09-02}
+- cartella: "Web/phpBB2 2.0.23 Final Release/mods"
+  file:
+    - {nome: "easymod_0.3.0.zip", byte: 181359, data: 2008-05-09}
+    - {nome: "easymod_0.3.0.zip.md5.txt", byte: 174, data: 2019-09-02}
+    - {nome: "Skype_1.0.7.zip", byte: 16517, data: 2008-05-09}
+    - {nome: "Skype_1.0.7.zip.md5.txt", byte: 172, data: 2019-09-02}
+    - {nome: "TextualConfirmation-1.0.7.zip", byte: 108595, data: 2008-05-09}
+    - {nome: "TextualConfirmation-1.0.7.zip.md5.txt", byte: 186, data: 2019-09-02}
+- cartella: "Web/phpBB2 2.0.23 Final Release/phpBB2"
+  file:
+    - {nome: "lang_french.zip", byte: 52173, data: 2008-05-08}
+    - {nome: "lang_french.zip.md5.txt", byte: 172, data: 2019-09-02}
+    - {nome: "lang_italian.zip", byte: 49351, data: 2008-05-08}
+    - {nome: "lang_italian.zip.md5.txt", byte: 173, data: 2019-09-02}
+    - {nome: "phpBB-2.0.23.zip", byte: 677695, data: 2008-05-08}
+    - {nome: "phpBB-2.0.23.zip.md5.txt", byte: 173, data: 2019-09-02}
+    - {nome: "subsilver_french.zip", byte: 17881, data: 2008-05-08}
+    - {nome: "subsilver_french.zip.md5.txt", byte: 177, data: 2019-09-02}
+    - {nome: "subsilver_italian.zip", byte: 13685, data: 2008-05-08}
+    - {nome: "subsilver_italian.zip.md5.txt", byte: 178, data: 2019-09-02}
+- cartella: "Web/SHN Forums V8"
+  file:
+    - {nome: "20021119162129_Moded Forum v3.4.03.8 By Serverhacker.zip", byte: 4471272, data: 2010-07-09}
+    - {nome: "20021119162129_Moded Forum v3.4.03.8 By Serverhacker.zip.md5", byte: 213, data: 2019-09-02}
+    - {nome: "20021119162129_Moded Forum v3.4.03.8 By Serverhacker.zip.md5.txt", byte: 213, data: 2019-09-02}
+- cartella: "Web/SHN Forums V8  (mods to rebuild)"
+  file:
+    - {nome: "www.shnemail.com - _3402mods_.htm", byte: 5771, data: 2019-09-02}
+    - {nome: "www.shnemail.com - _3402mods_.htm.md5", byte: 190, data: 2019-09-02}
+    - {nome: "www.shnemail.com - _3402mods_.htm.md5.txt", byte: 190, data: 2019-09-02}
+- cartella: "Web/SHN Forums V8  (mods to rebuild)/3402mods"
+  file:
+    - {nome: "125 Similes for SmileManagerv34.zip", byte: 64221, data: 2010-07-09}
+    - {nome: "125 Similes for SmileManagerv34.zip.md5", byte: 192, data: 2019-09-02}
+    - {nome: "125 Similes for SmileManagerv34.zip.md5.txt", byte: 192, data: 2019-09-02}
+    - {nome: "20-20020903120507.zip", byte: 49204, data: 2010-07-09}
+    - {nome: "20-20020903120507.zip.md5", byte: 178, data: 2019-09-02}
+    - {nome: "20-20020903120507.zip.md5.txt", byte: 178, data: 2019-09-02}
+    - {nome: "Active Users 40_17.zip", byte: 106492, data: 2010-07-09}
+    - {nome: "Active Users 40_17.zip.md5", byte: 179, data: 2019-09-02}
+    - {nome: "Active Users 40_17.zip.md5.txt", byte: 179, data: 2019-09-02}
+    - {nome: "AdvancedColorPicker.zip", byte: 7941, data: 2010-07-09}
+    - {nome: "AdvancedColorPicker.zip.md5", byte: 180, data: 2019-09-02}
+    - {nome: "AdvancedColorPicker.zip.md5.txt", byte: 180, data: 2019-09-02}
+    - {nome: "avatar34.zip", byte: 22136, data: 2010-07-09}
+    - {nome: "avatar34.zip.md5", byte: 169, data: 2019-09-02}
+    - {nome: "avatar34.zip.md5.txt", byte: 169, data: 2019-09-02}
+    - {nome: "avatar_mod_3.4.02.zip", byte: 42360, data: 2010-07-09}
+    - {nome: "avatar_mod_3.4.02.zip.md5", byte: 178, data: 2019-09-02}
+    - {nome: "avatar_mod_3.4.02.zip.md5.txt", byte: 178, data: 2019-09-02}
+    - {nome: "avatar_mod_3.4.03.zip", byte: 52530, data: 2010-07-09}
+    - {nome: "avatar_mod_3.4.03.zip.md5", byte: 178, data: 2019-09-02}
+    - {nome: "avatar_mod_3.4.03.zip.md5.txt", byte: 178, data: 2019-09-02}
+    - {nome: "Bandwidth Speed Test Mod.zip", byte: 12675, data: 2010-07-09}
+    - {nome: "Bandwidth Speed Test Mod.zip.md5", byte: 185, data: 2019-09-02}
+    - {nome: "Bandwidth Speed Test Mod.zip.md5.txt", byte: 185, data: 2019-09-02}
+    - {nome: "classified_ads_for_3-34-V2.zip", byte: 146, data: 2010-07-09}
+    - {nome: "classified_ads_for_3-34-V2.zip.md5", byte: 187, data: 2019-09-02}
+    - {nome: "classified_ads_for_3-34-V2.zip.md5.txt", byte: 187, data: 2019-09-02}
+    - {nome: "crash_banner_rotator_100.zip", byte: 67483, data: 2010-07-09}
+    - {nome: "crash_banner_rotator_100.zip.md5", byte: 185, data: 2019-09-02}
+    - {nome: "crash_banner_rotator_100.zip.md5.txt", byte: 185, data: 2019-09-02}
+    - {nome: "crash_callouts_100.zip", byte: 70952, data: 2010-07-09}
+    - {nome: "crash_callouts_100.zip.md5", byte: 179, data: 2019-09-02}
+    - {nome: "crash_callouts_100.zip.md5.txt", byte: 179, data: 2019-09-02}
+    - {nome: "crash_hover_colors_34xx.zip", byte: 9596, data: 2010-07-09}
+    - {nome: "crash_hover_colors_34xx.zip.md5", byte: 184, data: 2019-09-02}
+    - {nome: "crash_hover_colors_34xx.zip.md5.txt", byte: 184, data: 2019-09-02}
+    - {nome: "dbsetup.zip", byte: 4762, data: 2010-07-09}
+    - {nome: "dbsetup.zip.md5", byte: 168, data: 2019-09-02}
+    - {nome: "dbsetup.zip.md5.txt", byte: 168, data: 2019-09-02}
+    - {nome: "dropdown.zip", byte: 54177, data: 2010-07-09}
+    - {nome: "dropdown.zip.md5", byte: 169, data: 2019-09-02}
+    - {nome: "dropdown.zip.md5.txt", byte: 169, data: 2019-09-02}
+    - {nome: "Events Calendar Update.zip", byte: 19771, data: 2010-07-09}
+    - {nome: "Events Calendar Update.zip.md5", byte: 183, data: 2019-09-02}
+    - {nome: "Events Calendar Update.zip.md5.txt", byte: 183, data: 2019-09-02}
+    - {nome: "extended_color_code-34-34.zip", byte: 20038, data: 2010-07-09}
+    - {nome: "extended_color_code-34-34.zip.md5", byte: 186, data: 2019-09-02}
+    - {nome: "extended_color_code-34-34.zip.md5.txt", byte: 186, data: 2019-09-02}
+    - {nome: "flash_3.4.zip", byte: 50625, data: 2010-07-09}
+    - {nome: "flash_3.4.zip.md5", byte: 170, data: 2019-09-02}
+    - {nome: "flash_3.4.zip.md5.txt", byte: 170, data: 2019-09-02}
+    - {nome: "forum_topic_alsohere_code.zip", byte: 26088, data: 2010-07-09}
+    - {nome: "forum_topic_alsohere_code.zip.md5", byte: 186, data: 2019-09-02}
+    - {nome: "forum_topic_alsohere_code.zip.md5.txt", byte: 186, data: 2019-09-02}
+    - {nome: "Header Cell Image 3.4 MOD.zip", byte: 29678, data: 2010-07-09}
+    - {nome: "Header Cell Image 3.4 MOD.zip.md5", byte: 186, data: 2019-09-02}
+    - {nome: "Header Cell Image 3.4 MOD.zip.md5.txt", byte: 186, data: 2019-09-02}
+    - {nome: "inactive_users-34-11.zip", byte: 9461, data: 2010-07-09}
+    - {nome: "inactive_users-34-11.zip.md5", byte: 181, data: 2019-09-02}
+    - {nome: "inactive_users-34-11.zip.md5.txt", byte: 181, data: 2019-09-02}
+    - {nome: "ipgate_v071beta.zip", byte: 12998, data: 2010-07-09}
+    - {nome: "ipgate_v071beta.zip.md5", byte: 176, data: 2019-09-02}
+    - {nome: "ipgate_v071beta.zip.md5.txt", byte: 176, data: 2019-09-02}
+    - {nome: "LiquidChatModV1_02.zip", byte: 403402, data: 2010-07-09}
+    - {nome: "LiquidChatModV1_02.zip.md5", byte: 179, data: 2019-09-02}
+    - {nome: "LiquidChatModV1_02.zip.md5.txt", byte: 179, data: 2019-09-02}
+    - {nome: "message_icons-34-na.zip", byte: 10262, data: 2010-07-09}
+    - {nome: "message_icons-34-na.zip.md5", byte: 180, data: 2019-09-02}
+    - {nome: "message_icons-34-na.zip.md5.txt", byte: 180, data: 2019-09-02}
+    - {nome: "mikes_file_attachment_for_snitz.zip", byte: 4364, data: 2010-07-09}
+    - {nome: "mikes_file_attachment_for_snitz.zip.md5", byte: 192, data: 2019-09-02}
+    - {nome: "mikes_file_attachment_for_snitz.zip.md5.txt", byte: 192, data: 2019-09-02}
+    - {nome: "Nconvert.zip.md5", byte: 169, data: 2019-09-02}
+    - {nome: "Nconvert.zip.md5.txt", byte: 169, data: 2019-09-02}
+    - {nome: "new_events_calendar_-3403.zip", byte: 90167, data: 2010-07-09}
+    - {nome: "new_events_calendar_-3403.zip.md5", byte: 186, data: 2019-09-02}
+    - {nome: "new_events_calendar_-3403.zip.md5.txt", byte: 186, data: 2019-09-02}
+    - {nome: "newevents3403.zip", byte: 14334, data: 2010-07-09}
+    - {nome: "newevents3403.zip.md5", byte: 174, data: 2019-09-02}
+    - {nome: "newevents3403.zip.md5.txt", byte: 174, data: 2019-09-02}
+    - {nome: "news_forum_refreshed_v11.zip", byte: 8182, data: 2010-07-09}
+    - {nome: "news_forum_refreshed_v11.zip.md5", byte: 185, data: 2019-09-02}
+    - {nome: "news_forum_refreshed_v11.zip.md5.txt", byte: 185, data: 2019-09-02}
+    - {nome: "nextprev_topic_titl-34-34.zip", byte: 1382, data: 2010-07-09}
+    - {nome: "nextprev_topic_titl-34-34.zip.md5", byte: 186, data: 2019-09-02}
+    - {nome: "nextprev_topic_titl-34-34.zip.md5.txt", byte: 186, data: 2019-09-02}
+    - {nome: "Photoalbum34v15.zip", byte: 57581, data: 2010-07-09}
+    - {nome: "Photoalbum34v15.zip.md5", byte: 176, data: 2019-09-02}
+    - {nome: "Photoalbum34v15.zip.md5.txt", byte: 176, data: 2019-09-02}
+    - {nome: "Photoalbum34v180beta2.zip", byte: 68978, data: 2010-07-09}
+    - {nome: "Photoalbum34v180beta2.zip.md5", byte: 182, data: 2019-09-02}
+    - {nome: "Photoalbum34v180beta2.zip.md5.txt", byte: 182, data: 2019-09-02}
+    - {nome: "poll_mod-34-20.zip", byte: 164581, data: 2010-07-09}
+    - {nome: "poll_mod-34-20.zip.md5", byte: 175, data: 2019-09-02}
+    - {nome: "poll_mod-34-20.zip.md5.txt", byte: 175, data: 2019-09-02}
+    - {nome: "privatemessages3_4_02.zip", byte: 108332, data: 2010-07-09}
+    - {nome: "privatemessages3_4_02.zip.md5", byte: 182, data: 2019-09-02}
+    - {nome: "privatemessages3_4_02.zip.md5.txt", byte: 182, data: 2019-09-02}
+    - {nome: "sf2k_v34_01up02.zip", byte: 294916, data: 2010-07-09}
+    - {nome: "sf2k_v34_01up02.zip.md5", byte: 176, data: 2019-09-02}
+    - {nome: "sf2k_v34_01up02.zip.md5.txt", byte: 176, data: 2019-09-02}
+    - {nome: "sf2k_v34_02up03.zip", byte: 235005, data: 2010-07-09}
+    - {nome: "sf2k_v34_02up03.zip.md5", byte: 176, data: 2019-09-02}
+    - {nome: "sf2k_v34_02up03.zip.md5.txt", byte: 176, data: 2019-09-02}
+    - {nome: "sf2k_v34_03.zip", byte: 537182, data: 2010-07-09}
+    - {nome: "sf2k_v34_03.zip.md5", byte: 172, data: 2019-09-02}
+    - {nome: "sf2k_v34_03.zip.md5.txt", byte: 172, data: 2019-09-02}
+    - {nome: "SmileManager34.zip", byte: 48064, data: 2010-07-09}
+    - {nome: "SmileManager34.zip.md5", byte: 175, data: 2019-09-02}
+    - {nome: "SmileManager34.zip.md5.txt", byte: 175, data: 2019-09-02}
+    - {nome: "SmileManagerPlus.zip", byte: 50364, data: 2010-07-09}
+    - {nome: "SmileManagerPlus.zip.md5", byte: 177, data: 2019-09-02}
+    - {nome: "SmileManagerPlus.zip.md5.txt", byte: 177, data: 2019-09-02}
+    - {nome: "spellcheck2002.zip", byte: 1283102, data: 2010-07-09}
+    - {nome: "spellcheck2002.zip.md5.txt", byte: 175, data: 2019-09-02}
+    - {nome: "statistics_addon_refreshed_v11.zip", byte: 9728, data: 2010-07-09}
+    - {nome: "statistics_addon_refreshed_v11.zip.md5.txt", byte: 191, data: 2019-09-02}
+    - {nome: "stylemod0_94b.zip", byte: 40912, data: 2010-07-09}
+    - {nome: "stylemod0_94b.zip.md5.txt", byte: 174, data: 2019-09-02}
+    - {nome: "stylemod0_95b.zip", byte: 41119, data: 2010-07-09}
+    - {nome: "stylemod0_95b.zip.md5.txt", byte: 174, data: 2019-09-02}
+    - {nome: "superadminmod_html-34-34.zip", byte: 2116, data: 2010-07-09}
+    - {nome: "superadminmod_html-34-34.zip.md5.txt", byte: 185, data: 2019-09-02}
+    - {nome: "whoisinside.zip", byte: 13003, data: 2010-07-09}
+    - {nome: "whoisinside.zip.md5.txt", byte: 172, data: 2019-09-02}
+- cartella: "Web/SHN Forums V9"
+  file:
+    - {nome: "20080412015405_SHN_Forums_v9.zip", byte: 13236589, data: 2010-07-09}
+    - {nome: "20080412015405_SHN_Forums_v9.zip.md5.txt", byte: 189, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 3.0"
+  file:
+    - {nome: "Snitz_Forums_2000_v3_final.zip", byte: 237051, data: 2010-07-09}
+    - {nome: "Snitz_Forums_2000_v3_final.zip.md5.txt", byte: 187, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 3.1 Final"
+  file:
+    - {nome: "Snitz_Forums_2000_V3_1_final.zip", byte: 293900, data: 2010-07-09}
+    - {nome: "Snitz_Forums_2000_V3_1_final.zip.md5.txt", byte: 189, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 3.1 Service Release 1"
+  file:
+    - {nome: "Snitz_Forums_2000_v3_1_sr_1.zip", byte: 309379, data: 2010-07-09}
+    - {nome: "Snitz_Forums_2000_v3_1_sr_1.zip.md5.txt", byte: 188, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 3.1 Service Release 4"
+  file:
+    - {nome: "Snitz_Forums_2000_V3_1_SR4.zip", byte: 318982, data: 2010-07-09}
+    - {nome: "Snitz_Forums_2000_V3_1_SR4.zip.md5.txt", byte: 187, data: 2019-09-02}
+    - {nome: "Snitz_Update_20010210.zip", byte: 52923, data: 2010-07-09}
+    - {nome: "Snitz_Update_20010210.zip.md5.txt", byte: 182, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 3.3"
+  file:
+    - {nome: "config_v3302.zip", byte: 4034, data: 2010-07-09}
+    - {nome: "config_v3302.zip.md5.txt", byte: 173, data: 2019-09-02}
+    - {nome: "sf2k_v33.zip", byte: 395977, data: 2010-07-09}
+    - {nome: "sf2k_v33.zip.md5.txt", byte: 169, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 3.3.01"
+  file:
+    - {nome: "sf2k_v33_01.zip", byte: 396740, data: 2010-07-09}
+    - {nome: "sf2k_v33_01.zip.md5.txt", byte: 172, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 3.3.02"
+  file:
+    - {nome: "sf2k_v33_02.zip", byte: 396163, data: 2010-07-09}
+    - {nome: "sf2k_v33_02.zip.md5.txt", byte: 172, data: 2019-09-02}
+    - {nome: "sf2k_v33_up00to02.zip", byte: 85035, data: 2010-07-09}
+    - {nome: "sf2k_v33_up00to02.zip.md5.txt", byte: 178, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 3.3.04"
+  file:
+    - {nome: "sf2k_v33_03up04.zip", byte: 149329, data: 2010-07-09}
+    - {nome: "sf2k_v33_03up04.zip.md5.txt", byte: 176, data: 2019-09-02}
+    - {nome: "sf2k_v33_04.zip", byte: 398340, data: 2010-07-09}
+    - {nome: "sf2k_v33_04.zip.md5.txt", byte: 172, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 3.3.05"
+  file:
+    - {nome: "sf2k_v33_04up05.zip", byte: 52728, data: 2010-07-09}
+    - {nome: "sf2k_v33_04up05.zip.md5.txt", byte: 176, data: 2019-09-02}
+    - {nome: "sf2k_v33_05.zip", byte: 399192, data: 2010-07-09}
+    - {nome: "sf2k_v33_05.zip.md5.txt", byte: 172, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 3.4"
+  file:
+    - {nome: "sf2k_v34.zip", byte: 536887, data: 2010-07-09}
+    - {nome: "sf2k_v34.zip.md5.txt", byte: 169, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 3.4.01"
+  file:
+    - {nome: "sf2k_v34_01.zip", byte: 540332, data: 2010-07-09}
+    - {nome: "sf2k_v34_01.zip.md5.txt", byte: 172, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 3.4.02"
+  file:
+    - {nome: "sf2k_v34_01up02.zip", byte: 294916, data: 2010-07-09}
+    - {nome: "sf2k_v34_01up02.zip.md5.txt", byte: 176, data: 2019-09-02}
+    - {nome: "sf2k_v34_02.zip", byte: 537313, data: 2010-07-09}
+    - {nome: "sf2k_v34_02.zip.md5.txt", byte: 172, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 3.4.03"
+  file:
+    - {nome: "sf2k_v34_02up03.zip", byte: 235005, data: 2010-07-09}
+    - {nome: "sf2k_v34_02up03.zip.md5.txt", byte: 176, data: 2019-09-02}
+    - {nome: "sf2k_v34_03.zip", byte: 537182, data: 2010-07-09}
+    - {nome: "sf2k_v34_03.zip.md5.txt", byte: 172, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 3.4.04"
+  file:
+    - {nome: "sf2k_v34_04.zip", byte: 536760, data: 2010-07-09}
+    - {nome: "sf2k_v34_04.zip.md5.txt", byte: 172, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 3.4.05"
+  file:
+    - {nome: "sf2k_v34_05.zip", byte: 536979, data: 2010-07-09}
+    - {nome: "sf2k_v34_05.zip.md5.txt", byte: 172, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 3.4.06"
+  file:
+    - {nome: "sf2k_v34_05up06.zip", byte: 243975, data: 2010-07-09}
+    - {nome: "sf2k_v34_05up06.zip.md5.txt", byte: 176, data: 2019-09-02}
+    - {nome: "sf2k_v34_06.zip", byte: 528322, data: 2010-07-09}
+    - {nome: "sf2k_v34_06.zip.md5.txt", byte: 172, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 3.4.07"
+  file:
+    - {nome: "sf2k_v34_06up07.zip", byte: 269148, data: 2010-07-09}
+    - {nome: "sf2k_v34_06up07.zip.md5.txt", byte: 176, data: 2019-09-02}
+    - {nome: "sf2k_v34_07.zip", byte: 576564, data: 2010-07-09}
+    - {nome: "sf2k_v34_07.zip.md5.txt", byte: 172, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 4.0 Beta 1"
+  file:
+    - {nome: "sf2k_v40_b01.zip", byte: 434772, data: 2010-07-09}
+    - {nome: "sf2k_v40_b01.zip.md5.txt", byte: 173, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 4.0 Beta 2"
+  file:
+    - {nome: "sf2k_v40_b021.zip", byte: 498281, data: 2010-07-09}
+    - {nome: "sf2k_v40_b021.zip.md5.txt", byte: 174, data: 2019-09-02}
+- cartella: "Web/Snitz Forums 2000 4.0 Beta 3"
+  file:
+    - {nome: "sf2k_v40_b03.zip", byte: 510152, data: 2010-07-09}
+    - {nome: "sf2k_v40_b03.zip.md5.txt", byte: 173, data: 2019-09-02}

@@ -1,0 +1,20 @@
+# File e cartelle da NON mostrare in /archive/ e da NON caricare su Cloudflare R2:
+# materiale commerciale o protetto. Percorsi dentro l'archivio; * vale qualsiasi testo.
+# Una cartella esclude tutto il suo contenuto.
+
+# Sistemi operativi e Office
+- "Software/Office"
+- "Software/Windows/Microsoft Windows 10 Anniversary Update"
+
+# App commerciali
+- "Software/Android/ES Gestore File PRO*"
+- "Software/Android/Nova Launcher*"
+- "Software/Android/novalauncher*"
+- "apps/archive/Amazon *"
+
+# Contenuto o licenza non chiari
+- "Software/MINIKIT.zip"
+- "Software/C_Supremo.exe"
+
+# Grafica del gioco Pardus: i diritti sono dei proprietari del gioco
+- "Web/Pardus/ImagePacks"

@@ -4,8 +4,7 @@
 
 url: https://uncledan-site.github.io
 
-# files/ e uploads/ sono servite da pCloud; gallery/ è pubblicata qui
-# (sito di circa 690 MB, sotto il limite di 1 GB di GitHub Pages).
+# I file di archivio, uploads e gallery sono serviti da pCloud: qui ci sono solo le pagine.
 exclude:
   - .jekyll-cache
   - .sass-cache
