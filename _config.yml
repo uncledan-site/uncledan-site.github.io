@@ -89,9 +89,10 @@ copyright:             © 2017-2027. All rights reserved.
 # Indirizzi dei file esterni (senza barra finale)
 # ---------------------------------------------------------------------------------------
 # Le pagine di /gallery/ e /archive/ nascono dagli elenchi in `_data/`; i file stanno qui.
+# Le foto della gallery sono nel repository, in gallery/; l'archivio è su pCloud.
 # Con Cloudflare R2 diventano https://files.uncledan.it/gallery e .../archive,
 # e `archive_url_cartelle` si toglie.
-gallery_url:           https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/gallery
+gallery_url:           /gallery
 archive_url:           https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/archive
 archive_url_cartelle:
   apps:                https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/apps

@@ -24,7 +24,7 @@ Il sito risponde su <http://localhost:4000/>.
 | Articoli | `_posts/`, pubblicati in `/AAAA/MM/GG/titolo/` |
 | Pagine | file `.md` nella cartella principale |
 | Categorie e tag | `_featured_categories/` e `_featured_tags/`, un file ciascuno |
-| Gallery | elenco degli album in `_data/gallery.yml` |
+| Gallery | elenco degli album in `_data/gallery.yml`, foto in `gallery/` |
 | File Archive | elenco in `_data/archive.yml`, esclusioni in `_data/archive_esclusi.yml` |
 | Menu e impostazioni | `_config.yml` |
 
