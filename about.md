@@ -11,6 +11,6 @@ order: 1
 
 This is the [**Jekyll**](https://jekyllrb.com/) version of my blog.
 
-It is hosted on [**Netlify**](https://www.netlify.com/) and powered by the wonderful theme [**HydeJack**](https://hydejack.com/).
+It is hosted on [**GitHub Pages**](https://pages.github.com/) and powered by the wonderful theme [**HydeJack**](https://hydejack.com/).
 
-The DNS for custom domain is provided by [**Aruba.it**](https://www.aruba.it/).
+The DNS for custom domain is provided by [**Cloudflare**](https://www.cloudflare.com/).
