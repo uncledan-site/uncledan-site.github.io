@@ -1,0 +1,32 @@
+{%- comment -%}
+Pagina statica «Pagina spostata» per i vecchi indirizzi elencati in `redirect_from`.
+Sostituisce il layout di jekyll-redirect-from: risponde 200 come ogni altra pagina,
+mostra il nuovo indirizzo e dopo 5 secondi lo apre.
+{%- endcomment -%}
+{%- assign nuovo = page.redirect.to | remove_first: site.url -%}
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pagina spostata - {{ site.title }}</title>
+  <link rel="canonical" href="{{ page.redirect.to }}">
+  <meta http-equiv="refresh" content="5; url={{ nuovo }}">
+  <style>
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font: 1.1rem/1.6 "Noto Sans", Helvetica, Arial, sans-serif; color: #333; background: #fff; }
+    main { max-width: 38rem; padding: 2rem; border-top: .5rem solid {{ site.accent_color }}; }
+    h1 { margin-top: 0; font-family: "Roboto Slab", Helvetica, Arial, sans-serif; }
+    a { color: rgb(0,125,60); overflow-wrap: anywhere; }
+    @media (prefers-color-scheme: dark) { body { color: #ddd; background: #1b1b1b; } a { color: rgb(70,200,120); } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Pagina spostata</h1>
+    <p>Questa pagina ha cambiato indirizzo. Quello nuovo è:</p>
+    <p><a href="{{ nuovo }}">{{ page.redirect.to }}</a></p>
+    <p>Si apre da sola tra pochi secondi. Aggiorna i tuoi segnalibri.</p>
+    <p lang="en"><small>This page has moved. The new address opens in a few seconds.</small></p>
+  </main>
+</body>
+</html>

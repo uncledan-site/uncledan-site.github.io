@@ -1,27 +1,40 @@
-# Deploys for uncledan-site
+# uncledan.it
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/e402c2cb-5742-4831-9e84-9ef8c52255bf/deploy-status)](https://app.netlify.com/projects/uncledan-site/deploys)
+Codice sorgente di **[www.uncledan.it](https://www.uncledan.it)**, sito personale e blog di Daniele Lolli (UncleDan): articoli dal 2005 su informatica, Linux, Android e Hattrick, una galleria fotografica e un archivio di file.
 
-This repository contains the configuration and source code for the website hosted at **[www.uncledan.it](https://www.uncledan.it)**. The site is actively hosted and automatically deployed via **Netlify**.
+## Com'è fatto
 
-## Repository & Branching
+- [Jekyll](https://jekyllrb.com/) 4 con il tema [Hydejack](https://hydejack.com/) 9.2.1 (versione gratuita) e Ruby 3.3.
+- Pubblicazione su **GitHub Pages** con GitHub Actions: [`.github/workflows/pages.yml`](.github/workflows/pages.yml).
+- I file pesanti (immagini della galleria, archivio, allegati degli articoli) non sono nel repository: il sito li prende da un archivio esterno.
 
-- **Repository:** [uncledan-site/uncledan-site.github.io](https://github.com/uncledan-site/uncledan-site.github.io)
-- **Active Production Branch:** [hydejack-v9.0.4](https://github.com/uncledan-site/uncledan-site.github.io/tree/hydejack-v9.0.4)
-- **Current State:** Always tracking the [latest commit](https://github.com/uncledan-site/uncledan-site.github.io/commits/hydejack-v9.0.4) on the production branch.
+## Provarlo in locale
 
-## Automation & Deployment
+```bash
+bundle install
+bundle exec jekyll serve
+```
 
-Automated publishing is fully operational.
-- **Auto-publishing status:** **ON**
-- Deploys from the `hydejack-v9.0.4` branch are published automatically to Netlify.
+Il sito risponde su <http://localhost:4000/>.
 
-## Branch Maintenance & Historical Records
+## Contenuti
 
-The `hydejack-v9.0.4` branch is the sole active and maintained branch for this project.
+| Cosa | Dove |
+| --- | --- |
+| Articoli | `_posts/`, pubblicati in `/AAAA/MM/GG/titolo/` |
+| Pagine | file `.md` nella cartella principale |
+| Categorie e tag | `_featured_categories/` e `_featured_tags/`, un file ciascuno |
+| Gallery | elenco degli album in `_data/gallery.yml`, foto in `gallery/` |
+| File Archive | elenco in `_data/archive.yml`, esclusioni in `_data/archive_esclusi.yml` |
+| Menu e impostazioni | `_config.yml` |
 
-> [!NOTE]
-> **All other branches within this repository are preserved purely for historical purposes.** They represent legacy setups, older theme versions, or archival milestones and are no longer maintained, supported, or used for active deployments.
+Le pagine di `/gallery/` e `/archive/` si creano da sole dagli elenchi, con [`_plugins/pagine_da_elenco.rb`](_plugins/pagine_da_elenco.rb). Gli indirizzi dei file sono in `_config.yml` (`gallery_url`, `archive_url`): se i file si spostano si cambiano quelli e, se serve, gli elenchi.
+
+Gli indirizzi precedenti degli articoli sono in `redirect_from`: a ognuno corrisponde una pagina statica «Pagina spostata». Negli articoli importati `last_modified_at` è fisso: se ne modifichi uno, aggiorna la data o togli la riga.
+
+## Branch e versioni
+
+`master` è il branch pubblicato. Le modifiche ci arrivano con una pull request. Le versioni storiche del sito sono nelle [release](https://github.com/uncledan-site/uncledan-site.github.io/releases).
 
 ---
 *Copyright © Daniele Lolli (UncleDan).*

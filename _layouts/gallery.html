@@ -1,0 +1,16 @@
+---
+layout: page
+---
+<ul class="album-elenco">
+{% for album in page.album %}
+  <li>
+    <a href="{{ album.url | relative_url }}" class="no-hover">
+      <span class="album-anteprima">
+        {% for foto in album.foto limit:4 %}<img src="{{ foto.miniatura }}" width="120" height="120" alt="" loading="lazy">{% endfor %}
+      </span>
+      <span class="album-titolo">{{ album.titolo | escape }}</span>
+      <small class="faded">{{ album.foto | size }} foto</small>
+    </a>
+  </li>
+{% endfor %}
+</ul>

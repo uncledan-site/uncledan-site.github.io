@@ -1,0 +1,15 @@
+# Impostazioni usate solo dalla build di GitHub Pages durante il test
+# su https://uncledan-site.github.io (fase 4 del piano di migrazione).
+# Si toglie quando il dominio www.uncledan.it passa a GitHub Pages (fase 6).
+
+url: https://uncledan-site.github.io
+
+# I file di archivio e uploads sono serviti da pCloud; le foto della gallery sono nel repository.
+exclude:
+  - .jekyll-cache
+  - .sass-cache
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+  - netlify.toml
+  - README.md

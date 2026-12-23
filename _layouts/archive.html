@@ -1,0 +1,17 @@
+---
+layout: page
+---
+<p>
+  {% if page.percorso.size > 0 %}<a href="{{ '/archive/' | relative_url }}">File Archive</a>{% else %}File Archive{% endif %}
+  {% for passo in page.percorso %} / {% if forloop.last %}{{ passo.nome | escape }}{% else %}<a href="{{ passo.url | relative_url }}">{{ passo.nome | escape }}</a>{% endif %}{% endfor %}
+</p>
+<table class="archivio">
+  <thead><tr><th>Nome</th><th>Data</th><th>Dimensione</th></tr></thead>
+  <tbody>
+    {% if page.superiore %}<tr><td colspan="3"><a href="{{ page.superiore | relative_url }}">../ (cartella superiore)</a></td></tr>{% endif %}
+    {% for c in page.cartelle %}<tr><td><a href="{{ c.url | relative_url }}">{{ c.nome | escape }}/</a></td><td></td><td></td></tr>
+    {% endfor %}
+    {% for f in page.file %}<tr><td><a href="{{ f.url }}" class="no-mark-external">{{ f.nome | escape }}</a></td><td>{{ f.data | date: "%d/%m/%Y" }}</td><td>{{ f.peso }}</td></tr>
+    {% endfor %}
+  </tbody>
+</table>

@@ -1,0 +1,13 @@
+---
+layout: page
+---
+<p><a href="{{ '/gallery/' | relative_url }}">Gallery</a> / {{ page.title | escape }}</p>
+<ul class="foto-griglia" data-visore>
+{% for foto in page.foto %}
+  <li><a href="{{ foto.url }}" class="no-hover no-mark-external"><img src="{{ foto.miniatura }}" width="120" height="120" alt="{{ page.title | escape }}, foto {{ forloop.index }}" loading="lazy"></a></li>
+{% endfor %}
+</ul>
+<p class="album-nav">
+  <span>{% if page.prec %}<a href="{{ page.prec.url | relative_url }}">← {{ page.prec.titolo | escape }}</a>{% endif %}</span>
+  <span>{% if page.succ %}<a href="{{ page.succ.url | relative_url }}">{{ page.succ.titolo | escape }} →</a>{% endif %}</span>
+</p>
