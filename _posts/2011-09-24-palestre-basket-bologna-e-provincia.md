@@ -5,7 +5,9 @@ date: 2011-09-24T12:06:12+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1475
-permalink: /2011-09-24-palestre-basket-bologna-e-provincia.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2011-09-24-palestre-basket-bologna-e-provincia.html
 mytory_md_visits_count:
   - "52"
 categories:

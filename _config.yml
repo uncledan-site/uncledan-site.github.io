@@ -87,7 +87,7 @@ legal:
 copyright:             © 2017-2027. All rights reserved.
 
 # Format of the permalinks
-permalink:             /:categories/:year-:month-:day-:title/
+permalink:             /:year/:month/:day/:title/
 
 # Pagination configuration (used by the `blog` layout)
 paginate:              10
@@ -99,11 +99,11 @@ paginate_path:         /:num/
 
 collections:
   featured_categories:
-    permalink:         /:name/
+    permalink:         /category/:name/
     output:            true
 
   featured_tags:
-    permalink:         /tag-:name/
+    permalink:         /tag/:name/
     output:            true
 
   projects:

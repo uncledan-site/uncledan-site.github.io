@@ -5,7 +5,9 @@ date: 2008-11-05T10:59:14+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=122
-permalink: /2008-11-05-maestrolandia.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2008-11-05-maestrolandia.html
 mytory_md_visits_count:
   - "45"
 categories:

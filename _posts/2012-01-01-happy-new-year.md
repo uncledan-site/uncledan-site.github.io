@@ -5,7 +5,9 @@ date: 2012-01-01T00:00:07+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1518
-permalink: /2012-01-01-happy-new-year.html
+last_modified_at: 2019-09-11T13:14:10+02:00
+redirect_from:
+  - /2012-01-01-happy-new-year.html
 mytory_md_visits_count:
   - "54"
 categories:

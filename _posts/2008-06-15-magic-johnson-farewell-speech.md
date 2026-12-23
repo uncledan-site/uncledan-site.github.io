@@ -5,7 +5,9 @@ date: 2008-06-15T13:08:54+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=110
-permalink: /2008-06-15-magic-johnson-farewell-speech.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2008-06-15-magic-johnson-farewell-speech.html
 mytory_md_visits_count:
   - "25"
 categories:

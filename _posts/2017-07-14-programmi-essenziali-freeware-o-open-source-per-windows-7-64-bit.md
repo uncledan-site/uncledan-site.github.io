@@ -5,7 +5,9 @@ date: 2017-07-14T10:13:10+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=2485
-permalink: /2017-07-14-programmi-essenziali-freeware-o-open-source-per-windows-7-64-bit.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2017-07-14-programmi-essenziali-freeware-o-open-source-per-windows-7-64-bit.html
 mytory_md_visits_count:
   - "272"
 categories:

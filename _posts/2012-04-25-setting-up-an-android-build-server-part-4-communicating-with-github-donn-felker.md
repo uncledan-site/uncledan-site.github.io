@@ -5,7 +5,10 @@ date: 2012-04-25T19:52:34+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1661
-permalink: /2012-04-25-setting-up-an-android-build-server-part-4-communicating-with-github-donn-felker.html
+last_modified_at: 2019-09-13T14:53:32+02:00
+slug: setting-up-an-android-build-server-part-4-communicating-with-github
+redirect_from:
+  - /2012-04-25-setting-up-an-android-build-server-part-4-communicating-with-github-donn-felker.html
 mytory_md_visits_count:
   - "58"
 categories:

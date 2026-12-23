@@ -5,7 +5,9 @@ date: 2007-12-14T12:43:00+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=91
-permalink: /2007-12-14-nova-basket.html
+last_modified_at: 2019-09-11T13:14:10+02:00
+redirect_from:
+  - /2007-12-14-nova-basket.html
 mytory_md_visits_count:
   - "52"
 categories:

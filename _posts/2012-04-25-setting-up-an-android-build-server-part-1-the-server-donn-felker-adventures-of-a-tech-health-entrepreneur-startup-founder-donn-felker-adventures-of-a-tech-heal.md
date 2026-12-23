@@ -5,7 +5,10 @@ date: 2012-04-25T15:19:43+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1650
-permalink: /2012-04-25-setting-up-an-android-build-server-part-1-the-server-donn-felker-adventures-of-a-tech-health-entrepreneur-startup-founder-donn-felker-adventures-of-a-tech-heal.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+slug: setting-up-an-android-build-server-part-1-the-server
+redirect_from:
+  - /2012-04-25-setting-up-an-android-build-server-part-1-the-server-donn-felker-adventures-of-a-tech-health-entrepreneur-startup-founder-donn-felker-adventures-of-a-tech-heal.html
 mytory_md_visits_count:
   - "35"
 categories:

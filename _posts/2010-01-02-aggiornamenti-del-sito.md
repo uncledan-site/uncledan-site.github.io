@@ -5,7 +5,9 @@ date: 2010-01-02T19:21:06+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=586
-permalink: /2010-01-02-aggiornamenti-del-sito.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2010-01-02-aggiornamenti-del-sito.html
 mytory_md_visits_count:
   - "102"
 categories:

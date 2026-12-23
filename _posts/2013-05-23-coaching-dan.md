@@ -5,7 +5,9 @@ date: 2013-05-23T12:09:18+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1729
-permalink: /2013-05-23-coaching-dan.html
+last_modified_at: 2019-09-11T13:14:10+02:00
+redirect_from:
+  - /2013-05-23-coaching-dan.html
 mytory_md_visits_count:
   - "47"
 image: https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2013/05/AmichevoleCASTENASO21_05_2013-134.jpg

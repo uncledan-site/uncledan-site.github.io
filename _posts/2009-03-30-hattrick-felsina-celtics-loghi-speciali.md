@@ -5,7 +5,9 @@ date: 2009-03-30T23:12:27+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1105
-permalink: /2009-03-30-hattrick-felsina-celtics-loghi-speciali.html
+last_modified_at: 2019-09-11T13:14:10+02:00
+redirect_from:
+  - /2009-03-30-hattrick-felsina-celtics-loghi-speciali.html
 mytory_md_visits_count:
   - "601"
 categories:

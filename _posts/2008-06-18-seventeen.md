@@ -5,7 +5,9 @@ date: 2008-06-18T15:45:12+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=113
-permalink: /2008-06-18-seventeen.html
+last_modified_at: 2020-04-25T09:56:05+02:00
+redirect_from:
+  - /2008-06-18-seventeen.html
 mytory_md_visits_count:
   - "76"
 categories:

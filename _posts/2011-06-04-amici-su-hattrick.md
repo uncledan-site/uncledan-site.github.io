@@ -5,7 +5,9 @@ date: 2011-06-04T14:07:10+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1357
-permalink: /2011-06-04-amici-su-hattrick.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2011-06-04-amici-su-hattrick.html
 mytory_md_visits_count:
   - "36"
 categories:

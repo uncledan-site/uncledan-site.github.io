@@ -5,7 +5,9 @@ date: 2014-08-23T09:52:59+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1861
-permalink: /2014-08-23-come-creare-un-server-pxe-per-tutte-le-esigenze-ubuntu-14-04.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2014-08-23-come-creare-un-server-pxe-per-tutte-le-esigenze-ubuntu-14-04.html
 dsq_thread_id:
   - "6158418475"
 mytory_md_visits_count:
@@ -102,7 +104,7 @@ _Liberamente tratto da: <a href="http://blogging.dragon.org.uk/howto-setup-a-pxe
 # PXE Boot: configurare syslinux e dnsmasq
 
 <p style="text-align: left;">
-  <em>Originale: <a href="http://danielboca.blogspot.it/2012/02/boot-linux-from-network-using-pxe-and.html?m=1" target="_blank" rel="noopener">http://danielboca.blogspot.it/2012/02/boot-linux-from-network-using-pxe-and.html?m=1</a></em><br /> <em> Adattamento a Ubuntu di UncleDan: <a href="/2014-07-25-howto-boot-linux-from-network-using-pxe-and-dnsmasq-proxy-ubuntu-14-04.html" target="_blank" rel="noopener">/2014-07-25-howto-boot-linux-from-network-using-pxe-and-dnsmasq-proxy-ubuntu-14-04.html</a></em>
+  <em>Originale: <a href="http://danielboca.blogspot.it/2012/02/boot-linux-from-network-using-pxe-and.html?m=1" target="_blank" rel="noopener">http://danielboca.blogspot.it/2012/02/boot-linux-from-network-using-pxe-and.html?m=1</a></em><br /> <em> Adattamento a Ubuntu di UncleDan: <a href="/2014/07/25/howto-boot-linux-from-network-using-pxe-and-dnsmasq-proxy-ubuntu-14-04/" target="_blank" rel="noopener">/2014/07/25/howto-boot-linux-from-network-using-pxe-and-dnsmasq-proxy-ubuntu-14-04/</a></em>
 </p>
 
 <div>

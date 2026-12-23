@@ -5,7 +5,9 @@ date: 2009-03-28T11:24:21+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=144
-permalink: /2009-03-28-il-nuovo-che-avanza.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2009-03-28-il-nuovo-che-avanza.html
 mytory_md_visits_count:
   - "1038"
 categories:

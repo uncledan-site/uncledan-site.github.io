@@ -5,7 +5,10 @@ date: 2018-04-13T18:35:57+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=2547
-permalink: /2018-04-13-2018-04-13-come-installare-jekyll-su-nethserver-7-x-linux-centos-7.html
+last_modified_at: 2019-09-13T14:53:32+02:00
+slug: come-installare-jekyll-su-nethserver-7-x-linux-centos-7
+redirect_from:
+  - /2018-04-13-2018-04-13-come-installare-jekyll-su-nethserver-7-x-linux-centos-7.html
 mytory_md_path:
   - https://raw.githubusercontent.com/UncleDan/uncledan.github.io/master/_posts/2018-04-13-come-installare-jekyll-su-nethserver-7-x-linux-centos-7.md
 mytory_md_text:

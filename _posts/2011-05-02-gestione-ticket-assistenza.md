@@ -5,7 +5,9 @@ date: 2011-05-02T20:17:43+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=781
-permalink: /2011-05-02-gestione-ticket-assistenza.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2011-05-02-gestione-ticket-assistenza.html
 dsq_thread_id:
   - "6162096365"
 mytory_md_visits_count:

@@ -5,7 +5,9 @@ date: 2015-03-07T16:14:40+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1953
-permalink: /2015-03-07-controller-active-directory-con-ubuntu-14-04-si-puo-fare.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2015-03-07-controller-active-directory-con-ubuntu-14-04-si-puo-fare.html
 mytory_md_visits_count:
   - "318"
 categories:

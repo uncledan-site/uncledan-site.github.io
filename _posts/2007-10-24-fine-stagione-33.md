@@ -5,7 +5,9 @@ date: 2007-10-24T13:18:36+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=80
-permalink: /2007-10-24-fine-stagione-33.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2007-10-24-fine-stagione-33.html
 mytory_md_visits_count:
   - "50"
 categories:

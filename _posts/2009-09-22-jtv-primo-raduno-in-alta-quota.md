@@ -5,7 +5,9 @@ date: 2009-09-22T21:27:25+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=431
-permalink: /2009-09-22-jtv-primo-raduno-in-alta-quota.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2009-09-22-jtv-primo-raduno-in-alta-quota.html
 mytory_md_visits_count:
   - "43"
 categories:

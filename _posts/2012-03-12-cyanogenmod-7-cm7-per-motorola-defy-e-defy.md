@@ -5,7 +5,9 @@ date: 2012-03-12T23:24:27+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1615
-permalink: /2012-03-12-cyanogenmod-7-cm7-per-motorola-defy-e-defy.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2012-03-12-cyanogenmod-7-cm7-per-motorola-defy-e-defy.html
 mytory_md_visits_count:
   - "48"
 categories:

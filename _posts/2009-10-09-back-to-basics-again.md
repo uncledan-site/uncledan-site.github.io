@@ -4,7 +4,9 @@ title: 'Back To Basics&#8230; Again!'
 date: 2009-10-09T21:48:13+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
-permalink: /2009-10-09-back-to-basics-again.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2009-10-09-back-to-basics-again.html
 mytory_md_visits_count:
   - "56"
 categories:

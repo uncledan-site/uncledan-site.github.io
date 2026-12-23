@@ -5,7 +5,9 @@ date: 2007-10-13T15:44:15+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1200
-permalink: /2007-10-13-hattrick-flag-chasing-2.html
+last_modified_at: 2020-04-25T09:56:05+02:00
+redirect_from:
+  - /2007-10-13-hattrick-flag-chasing-2.html
 mytory_md_visits_count:
   - "388"
 categories:

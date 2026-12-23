@@ -5,7 +5,9 @@ date: 2014-07-25T17:30:49+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1829
-permalink: /2014-07-25-howto-boot-linux-from-network-using-pxe-and-dnsmasq-proxy-ubuntu-14-04.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2014-07-25-howto-boot-linux-from-network-using-pxe-and-dnsmasq-proxy-ubuntu-14-04.html
 dsq_thread_id:
   - "6163722910"
 mytory_md_visits_count:

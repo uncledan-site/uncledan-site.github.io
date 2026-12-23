@@ -4,7 +4,9 @@ title: Album Art e iTunes
 date: 2009-10-21T21:39:28+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
-permalink: /2009-10-21-album-art-e-itunes.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2009-10-21-album-art-e-itunes.html
 mytory_md_visits_count:
   - "49"
 categories:

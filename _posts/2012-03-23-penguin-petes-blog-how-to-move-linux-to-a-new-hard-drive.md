@@ -5,7 +5,9 @@ date: 2012-03-23T07:27:01+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1638
-permalink: /2012-03-23-penguin-petes-blog-how-to-move-linux-to-a-new-hard-drive.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2012-03-23-penguin-petes-blog-how-to-move-linux-to-a-new-hard-drive.html
 mytory_md_visits_count:
   - "33"
 categories:

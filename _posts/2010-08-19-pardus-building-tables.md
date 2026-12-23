@@ -5,7 +5,9 @@ date: 2010-08-19T09:44:28+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1278
-permalink: /2010-08-19-pardus-building-tables.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2010-08-19-pardus-building-tables.html
 mytory_md_visits_count:
   - "237"
 categories:

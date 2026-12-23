@@ -3,7 +3,9 @@ title: 'Nethserver 6.x - Expanding capacity by moving ibay to two new disks in m
 date: 2019-06-11T20:00:00+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
-permalink: /2019-06-11-nethserver-6-x-expanding-capacity-by-moving-ibay-to-two-new-disks-in-mirror.html
+last_modified_at: 2020-03-22T16:07:29+01:00
+redirect_from:
+  - /2019-06-11-nethserver-6-x-expanding-capacity-by-moving-ibay-to-two-new-disks-in-mirror.html
 categories:
   - Tech
   - Linux

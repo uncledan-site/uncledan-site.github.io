@@ -3,7 +3,9 @@ title: Installare le VirtualBox Guest Additions su Debian 12 Bookworm da linea d
 date: 2023-07-27T18:30:00+02:00
 author: Daniele Lolli (UncleDan)
 layout: post
-permalink: /2023-07-27-installare-le-virtualbox-guest-additions-su-debian-12-bookworm-da-linea-di-comando-console-bash
+last_modified_at: 2023-07-28T12:54:38+02:00
+redirect_from:
+  - /2023-07-27-installare-le-virtualbox-guest-additions-su-debian-12-bookworm-da-linea-di-comando-console-bash.html
 categories:
   - Linux
   - Tech

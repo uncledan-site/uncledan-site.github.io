@@ -5,7 +5,9 @@ date: 2008-01-27T16:32:44+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=92
-permalink: /2008-01-27-frank-is-back.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2008-01-27-frank-is-back.html
 mytory_md_visits_count:
   - "207"
 categories:

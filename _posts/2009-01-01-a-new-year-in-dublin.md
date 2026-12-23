@@ -5,7 +5,9 @@ date: 2009-01-01T02:30:32+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1012
-permalink: /2009-01-01-a-new-year-in-dublin.html
+last_modified_at: 2019-09-11T13:14:10+02:00
+redirect_from:
+  - /2009-01-01-a-new-year-in-dublin.html
 mytory_md_visits_count:
   - "41"
 image: https://filedn.com/lAHAHtmqjaTjJxFAtUSMfN8/files/uploads/2011/05/Capodanno2009-2009-01-01-023036-DAN-P1010241-TN.png

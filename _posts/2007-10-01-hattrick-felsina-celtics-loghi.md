@@ -5,7 +5,9 @@ date: 2007-10-01T18:41:54+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1100
-permalink: /2007-10-01-hattrick-felsina-celtics-loghi.html
+last_modified_at: 2019-09-11T13:14:10+02:00
+redirect_from:
+  - /2007-10-01-hattrick-felsina-celtics-loghi.html
 mytory_md_visits_count:
   - "194"
 categories:
@@ -44,4 +46,4 @@ tags:
 
 ## Altri articoli sui loghi:
 
-  1. [Loghi speciali](/2009-03-30-hattrick-felsina-celtics-loghi-speciali.html "Loghi speciali")
+  1. [Loghi speciali](/2009/03/30/hattrick-felsina-celtics-loghi-speciali/ "Loghi speciali")

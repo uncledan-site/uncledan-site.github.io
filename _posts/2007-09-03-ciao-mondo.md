@@ -4,7 +4,9 @@ title: Ciao mondo!!
 date: 2007-09-03T14:01:48+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
-permalink: /2007-09-03-ciao-mondo.html
+last_modified_at: 2018-09-19T17:08:54+02:00
+redirect_from:
+  - /2007-09-03-ciao-mondo.html
 mytory_md_visits_count:
   - "73"
 categories:

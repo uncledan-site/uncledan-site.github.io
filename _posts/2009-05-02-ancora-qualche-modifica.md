@@ -5,7 +5,9 @@ date: 2009-05-02T14:14:24+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=336
-permalink: /2009-05-02-ancora-qualche-modifica.html
+last_modified_at: 2019-09-13T14:53:32+02:00
+redirect_from:
+  - /2009-05-02-ancora-qualche-modifica.html
 mytory_md_visits_count:
   - "51"
 categories:

@@ -5,7 +5,10 @@ date: 2012-04-25T15:23:28+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1654
-permalink: /2012-04-25-setting-up-an-android-build-server-part-3-installing-the-android-sdk-donn-felker-adventures-of-a-tech-health-entrepreneur-startup-founder-donn-felker-adventures.html
+last_modified_at: 2020-04-25T09:56:05+02:00
+slug: setting-up-an-android-build-server-part-3-installing-the-android-sdk
+redirect_from:
+  - /2012-04-25-setting-up-an-android-build-server-part-3-installing-the-android-sdk-donn-felker-adventures-of-a-tech-health-entrepreneur-startup-founder-donn-felker-adventures.html
 mytory_md_visits_count:
   - "77"
 categories:

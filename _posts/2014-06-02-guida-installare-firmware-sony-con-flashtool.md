@@ -5,7 +5,9 @@ date: 2014-06-02T21:34:30+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1800
-permalink: /2014-06-02-guida-installare-firmware-sony-con-flashtool.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2014-06-02-guida-installare-firmware-sony-con-flashtool.html
 mytory_md_visits_count:
   - "45"
 categories:

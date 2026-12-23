@@ -3,7 +3,9 @@ title: Formattare una chiavetta in ext4 con parted
 date: 2020-06-23T13:19:00+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
-permalink: /2020-06-23-formattare-una-chiavetta-in-ext4-con-parted
+last_modified_at: 2020-09-07T12:42:52+02:00
+redirect_from:
+  - /2020-06-23-formattare-una-chiavetta-in-ext4-con-parted.html
 categories:
   - Linux
   - Tech

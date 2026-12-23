@@ -5,7 +5,9 @@ date: 2014-04-27T15:52:31+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1791
-permalink: /2014-04-27-usb_installation-groovyarcade-guide-to-usb-flash-drive-installation-arcade-gnulinux-system-livecdliveusb-64-or-32-bit-google-project-hosting.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2014-04-27-usb_installation-groovyarcade-guide-to-usb-flash-drive-installation-arcade-gnulinux-system-livecdliveusb-64-or-32-bit-google-project-hosting.html
 mytory_md_visits_count:
   - "71"
 categories:

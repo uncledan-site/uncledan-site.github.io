@@ -5,7 +5,9 @@ date: 2008-05-10T17:24:47+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=100
-permalink: /2008-05-10-nuovo-parco-giochi.html
+last_modified_at: 2019-09-11T13:14:10+02:00
+redirect_from:
+  - /2008-05-10-nuovo-parco-giochi.html
 mytory_md_visits_count:
   - "56"
 categories:

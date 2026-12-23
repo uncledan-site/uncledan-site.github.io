@@ -5,7 +5,9 @@ date: 2009-12-19T17:16:01+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=578
-permalink: /2009-12-19-neve-a-bologna.html
+last_modified_at: 2019-09-13T14:53:32+02:00
+redirect_from:
+  - /2009-12-19-neve-a-bologna.html
 mytory_md_visits_count:
   - "55"
 categories:

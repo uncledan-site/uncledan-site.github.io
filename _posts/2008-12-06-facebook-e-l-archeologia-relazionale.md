@@ -5,7 +5,9 @@ date: 2008-12-06T20:18:52+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=131
-permalink: /2008-12-06-facebook-e-l-archeologia-relazionale.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2008-12-06-facebook-e-l-archeologia-relazionale.html
 mytory_md_visits_count:
   - "46"
 categories:

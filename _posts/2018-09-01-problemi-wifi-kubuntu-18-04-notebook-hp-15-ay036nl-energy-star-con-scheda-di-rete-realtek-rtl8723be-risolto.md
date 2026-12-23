@@ -5,7 +5,9 @@ date: 2018-09-01T15:54:16+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=2608
-permalink: /2018-09-01-problemi-wifi-kubuntu-18-04-notebook-hp-15-ay036nl-energy-star-con-scheda-di-rete-realtek-rtl8723be-risolto.html
+last_modified_at: 2019-09-13T14:53:32+02:00
+redirect_from:
+  - /2018-09-01-problemi-wifi-kubuntu-18-04-notebook-hp-15-ay036nl-energy-star-con-scheda-di-rete-realtek-rtl8723be-risolto.html
 categories:
   - Linux
   - PC

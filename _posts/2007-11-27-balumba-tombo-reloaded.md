@@ -5,7 +5,9 @@ date: 2007-11-27T13:19:47+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=86
-permalink: /2007-11-27-balumba-tombo-reloaded.html
+last_modified_at: 2020-04-25T09:56:05+02:00
+redirect_from:
+  - /2007-11-27-balumba-tombo-reloaded.html
 mytory_md_visits_count:
   - "41"
 categories:

@@ -5,7 +5,9 @@ date: 2008-05-29T12:28:19+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=103
-permalink: /2008-05-29-aggiornamento.html
+last_modified_at: 2019-09-11T13:14:10+02:00
+redirect_from:
+  - /2008-05-29-aggiornamento.html
 mytory_md_visits_count:
   - "53"
 categories:

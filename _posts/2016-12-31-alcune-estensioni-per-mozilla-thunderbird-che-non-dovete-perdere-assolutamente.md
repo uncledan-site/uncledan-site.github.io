@@ -5,7 +5,9 @@ date: 2016-12-31T12:40:33+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=2408
-permalink: /2016-12-31-alcune-estensioni-per-mozilla-thunderbird-che-non-dovete-perdere-assolutamente.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2016-12-31-alcune-estensioni-per-mozilla-thunderbird-che-non-dovete-perdere-assolutamente.html
 mytory_md_visits_count:
   - "283"
 categories:

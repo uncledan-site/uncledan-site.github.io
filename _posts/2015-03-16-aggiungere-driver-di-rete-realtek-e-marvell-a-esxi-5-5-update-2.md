@@ -5,7 +5,9 @@ date: 2015-03-16T21:55:50+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1958
-permalink: /2015-03-16-aggiungere-driver-di-rete-realtek-e-marvell-a-esxi-5-5-update-2.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2015-03-16-aggiungere-driver-di-rete-realtek-e-marvell-a-esxi-5-5-update-2.html
 dsq_thread_id:
   - "6155964386"
 mytory_md_visits_count:

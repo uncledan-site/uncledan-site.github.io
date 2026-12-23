@@ -5,7 +5,9 @@ date: 2014-08-13T15:56:24+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1837
-permalink: /2014-08-13-installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20.html
+last_modified_at: 2019-09-11T13:14:10+02:00
+redirect_from:
+  - /2014-08-13-installare-windows-seven-7-professional-32-bit-su-toshiba-qosmio-g20.html
 mytory_md_visits_count:
   - "392"
 categories:

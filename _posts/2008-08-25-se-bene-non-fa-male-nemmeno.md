@@ -5,7 +5,9 @@ date: 2008-08-25T13:11:38+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=117
-permalink: /2008-08-25-se-bene-non-fa-male-nemmeno.html
+last_modified_at: 2020-04-25T09:56:05+02:00
+redirect_from:
+  - /2008-08-25-se-bene-non-fa-male-nemmeno.html
 mytory_md_visits_count:
   - "54"
 categories:

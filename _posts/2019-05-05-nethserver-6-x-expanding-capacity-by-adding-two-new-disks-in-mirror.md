@@ -3,7 +3,9 @@ title: 'Nethserver 6.x - Expanding capacity by adding two new disks in mirror (T
 date: 2019-05-05T20:00:00+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
-permalink: /2019-05-05-nethserver-6-x-expanding-capacity-by-adding-two-new-disks-in-mirror.html
+last_modified_at: 2019-09-11T13:19:07+02:00
+redirect_from:
+  - /2019-05-05-nethserver-6-x-expanding-capacity-by-adding-two-new-disks-in-mirror.html
 categories:
   - Tech
   - Linux

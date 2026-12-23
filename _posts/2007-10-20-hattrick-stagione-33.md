@@ -5,7 +5,9 @@ date: 2007-10-20T14:00:52+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1076
-permalink: /2007-10-20-hattrick-stagione-33.html
+last_modified_at: 2019-09-11T13:14:10+02:00
+redirect_from:
+  - /2007-10-20-hattrick-stagione-33.html
 mytory_md_visits_count:
   - "45"
 categories:

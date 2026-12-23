@@ -5,7 +5,9 @@ date: 2010-08-25T22:41:49+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=734
-permalink: /2010-08-25-ultima-fatica-pardusiana.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2010-08-25-ultima-fatica-pardusiana.html
 mytory_md_visits_count:
   - "48"
 categories:

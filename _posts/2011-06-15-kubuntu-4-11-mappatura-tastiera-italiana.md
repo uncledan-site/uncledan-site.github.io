@@ -5,7 +5,9 @@ date: 2011-06-15T20:14:06+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1391
-permalink: /2011-06-15-kubuntu-4-11-mappatura-tastiera-italiana.html
+last_modified_at: 2019-09-11T13:14:10+02:00
+redirect_from:
+  - /2011-06-15-kubuntu-4-11-mappatura-tastiera-italiana.html
 mytory_md_visits_count:
   - "116"
 categories:
@@ -20,7 +22,7 @@ tags:
   - tastiera
 ---
 <p style="text-align: justify;">
-  Ad imperitura memoria del sottoscritto e dei neofiti che come lui cercano le soluzioni più improbabili quando quella giusta è la più banale ed evidente. Dopo aver <a title="Kubuntu 4.11: prima impressione… sconvolgente!" href="/2011-06-13-kubuntu-4-11-prima-impressione-sconvolgente.html">installato Kubuntu 4.11 sul mio Toshiba Qosmio</a> uno dei problemi più fastidiosi era la mappatura sbagliata della tastiera. Infatti io digito su un layout italiano, mentre Linux pensava di usarne uno americano, con conseguente malfunzionamento di tutte le lettere accentate e di tutti i tasti che si ottengono con Alt Gr. Dopo aver riconfigurato, disinstallato e reinstallato quintali di pacchetto la soluzione era&#8230; <strong>un check</strong>!
+  Ad imperitura memoria del sottoscritto e dei neofiti che come lui cercano le soluzioni più improbabili quando quella giusta è la più banale ed evidente. Dopo aver <a title="Kubuntu 4.11: prima impressione… sconvolgente!" href="/2011/06/13/kubuntu-4-11-prima-impressione-sconvolgente/">installato Kubuntu 4.11 sul mio Toshiba Qosmio</a> uno dei problemi più fastidiosi era la mappatura sbagliata della tastiera. Infatti io digito su un layout italiano, mentre Linux pensava di usarne uno americano, con conseguente malfunzionamento di tutte le lettere accentate e di tutti i tasti che si ottengono con Alt Gr. Dopo aver riconfigurato, disinstallato e reinstallato quintali di pacchetto la soluzione era&#8230; <strong>un check</strong>!
 </p>
 
 <p style="text-align: justify;">

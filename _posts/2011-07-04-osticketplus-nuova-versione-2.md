@@ -5,7 +5,9 @@ date: 2011-07-04T12:13:58+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1430
-permalink: /2011-07-04-osticketplus-nuova-versione-2.html
+last_modified_at: 2019-09-11T13:14:10+02:00
+redirect_from:
+  - /2011-07-04-osticketplus-nuova-versione-2.html
 mytory_md_visits_count:
   - "47"
 categories:

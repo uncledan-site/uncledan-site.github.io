@@ -5,7 +5,9 @@ date: 2016-11-12T16:07:29+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=2346
-permalink: /2016-11-12-come-installare-invoicex-in-rete-con-server-windows-mysql.html
+last_modified_at: 2019-09-13T14:53:32+02:00
+redirect_from:
+  - /2016-11-12-come-installare-invoicex-in-rete-con-server-windows-mysql.html
 dsq_thread_id:
   - "6161912748"
 mytory_md_visits_count:

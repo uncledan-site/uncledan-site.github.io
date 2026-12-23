@@ -5,7 +5,9 @@ date: 2015-09-28T20:00:08+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=2245
-permalink: /2015-09-28-nethserver-ricostruire-il-mirror-software.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2015-09-28-nethserver-ricostruire-il-mirror-software.html
 dsq_thread_id:
   - "6164673896"
 mytory_md_visits_count:

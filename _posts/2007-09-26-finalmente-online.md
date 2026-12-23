@@ -5,7 +5,9 @@ date: 2007-09-26T13:03:48+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=14
-permalink: /2007-09-26-finalmente-online.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2007-09-26-finalmente-online.html
 mytory_md_visits_count:
   - "45"
 categories:

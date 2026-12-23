@@ -5,7 +5,9 @@ date: 2009-04-04T10:46:08+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=1269
-permalink: /2009-04-04-pardus-tools.html
+last_modified_at: 2019-09-11T13:14:10+02:00
+redirect_from:
+  - /2009-04-04-pardus-tools.html
 dsq_thread_id:
   - "6164294117"
 mytory_md_visits_count:

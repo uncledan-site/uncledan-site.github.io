@@ -4,7 +4,9 @@ title: Supporto USB 2.0 in Windows 2000 Professional
 date: 2010-05-29T20:44:20+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
-permalink: /2010-05-29-supporto-usb-2-0-in-windows-2000-professional.html
+last_modified_at: 2019-09-13T14:53:32+02:00
+redirect_from:
+  - /2010-05-29-supporto-usb-2-0-in-windows-2000-professional.html
 mytory_md_visits_count:
   - "105"
 categories:

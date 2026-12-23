@@ -5,7 +5,9 @@ date: 2009-12-11T23:34:41+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=572
-permalink: /2009-12-11-chromizziamo-firefox.html
+last_modified_at: 2019-09-11T13:09:05+02:00
+redirect_from:
+  - /2009-12-11-chromizziamo-firefox.html
 mytory_md_visits_count:
   - "42"
 categories:

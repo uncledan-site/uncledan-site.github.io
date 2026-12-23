@@ -5,7 +5,9 @@ date: 2018-09-07T18:22:53+00:00
 author: Daniele Lolli (UncleDan)
 layout: post
 guid: old-wordpress-guid=2613
-permalink: /2018-09-07-github-pages-con-dns-aruba-si-puo-fare.html
+last_modified_at: 2019-09-11T13:14:10+02:00
+redirect_from:
+  - /2018-09-07-github-pages-con-dns-aruba-si-puo-fare.html
 categories:
   - Tech
   - Web
